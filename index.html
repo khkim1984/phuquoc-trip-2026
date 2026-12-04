@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>푸꾸옥 가족 여행 가이드 (여행 준비 & 북부 1일차)</title>
+<style>
+  :root {
+    --primary: #0f766e;
+    --primary-light: #f0fdfa;
+    --accent: #d97706;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 16px;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  header {
+    background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+    color: #fff;
+    padding: 24px 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.15);
+  }
+  header h1 { font-size: 1.4rem; margin-bottom: 6px; }
+  header p { font-size: 0.9rem; opacity: 0.9; }
+  .badge-offline {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    padding: 3px 10px;
+    border-radius: 99px;
+    font-size: 0.78rem;
+    margin-top: 10px;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  h2 {
+    font-size: 1.15rem;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  h3 {
+    font-size: 1rem;
+    color: #0f172a;
+    margin: 16px 0 8px;
+  }
+  .checklist { list-style: none; }
+  .checklist li {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.94rem;
+  }
+  .checklist li:last-child { border-bottom: none; }
+  .checklist input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 3px;
+    accent-color: var(--primary);
+    flex-shrink: 0;
+  }
+  .status-done {
+    color: #059669;
+    font-weight: 700;
+    font-size: 0.82rem;
+    background: #ecfdf5;
+    padding: 2px 7px;
+    border-radius: 6px;
+    margin-left: 4px;
+  }
+  .status-pending {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.82rem;
+    background: #fffbeb;
+    padding: 2px 7px;
+    border-radius: 6px;
+    margin-left: 4px;
+  }
+  .timeline { border-left: 3px solid var(--primary); padding-left: 16px; margin-left: 6px; }
+  .time-block { position: relative; margin-bottom: 18px; }
+  .time-block:last-child { margin-bottom: 0; }
+  .time-block::before {
+    content: "";
+    position: absolute;
+    left: -22px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+    border: 2px solid #fff;
+  }
+  .time-title { font-weight: 700; color: var(--primary); font-size: 0.96rem; }
+  .time-desc { font-size: 0.92rem; color: var(--text); margin-top: 4px; }
+  .tip-box {
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-top: 12px;
+  }
+  .rest-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  .rest-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+  .rest-card strong { color: #0f172a; display: block; margin-bottom: 3px; }
+  .link-list { display: flex; flex-direction: column; gap: 10px; }
+  .link-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 16px;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 600;
+    font-size: 0.93rem;
+  }
+  .link-btn span.sub {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .link-btn span.arrow { color: var(--primary); font-weight: 700; }
+  footer {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin: 24px 0 12px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌴 푸꾸옥 3박 5일 가족 여행 수첩</h1>
+  <p>솔 바이 멜리아 에어텔 (성인 2 · 도윤이 1) | 12/16(수) ~ 12/20(일)</p>
+  <span class="badge-offline">✈️ 오프라인 열람 지원 (스마트폰 저장용)</span>
+</header>
+
+<section>
+  <h2>✅ 1. 여행 준비 및 체크리스트</h2>
+  <ul class="checklist">
+    <li>
+      <input type="checkbox" checked>
+      <div><strong>항공 E-티켓 &amp; 숙소 바우처</strong> <span class="status-done">수령 완료</span><br>
+      <span style="font-size:0.86rem; color:#475569;">이스타항공(ZE581/ZE582) 영문명·생년월일 일치 확인 완료. 스마트폰 갤러리(오프라인)에 캡처본 저장해 두기.</span></div>
+    </li>
+    <li>
+      <input type="checkbox" checked>
+      <div><strong>결제 수단 세팅 (클룩 · 그랩 · 오프라인)</strong> <span class="status-done">설정 완료</span><br>
+      <span style="font-size:0.86rem; color:#475569;">• 클룩(Klook): 해외결제 카드 등록 완료<br>• 그랩(Grab): 카카오페이 연결 완료 (비상용 카드 1장 보조 등록 및 카카오페이 머니 잔액 충전 권장)<br>• 현장 결제: 카카오페이 해외결제 NFC 등록 완료 (사용 시 카카오페이 앱 먼저 실행 후 단말기 접촉)</span></div>
+    </li>
+    <li>
+      <input type="checkbox">
+      <div><strong>북부 투어 티켓 결제 (빈원더스 + 사파리 1일 콤보)</strong> <span class="status-pending">장바구니 보관</span><br>
+      <span style="font-size:0.86rem; color:#475569;">푸꾸옥 도착 후 날씨와 도윤이 컨디션 확인 뒤 <strong>방문 전날 저녁</strong> 결제 (키 100~139cm 아동 요금 기준).</span></div>
+    </li>
+    <li>
+      <input type="checkbox">
+      <div><strong>출국 전 최종 점검 사항</strong><br>
+      <span style="font-size:0.86rem; color:#475569;">• 여권 3인 유효기간(6개월 이상) 및 실물 지참<br>• 로밍/유심(eSIM) 개통 및 솔 바이 멜리아 심야(21:20 도착) 픽업 셔틀 여부 확인<br>• 도윤이 상비약(해열제, 지사제, 소화제, 밴드), 래시가드, 아쿠아슈즈, 모자, 선크림</span></div>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>🦁 2. 북부 1일차 추천 일정 (12/17 목)</h2>
+  <p style="font-size:0.88rem; color:#475569; margin-bottom:14px;">도윤이가 좋아하는 <strong>아쿠아리움(씨 쉘)</strong>을 중심으로 체력을 안배한 맞춤 동선입니다. (중부 숙소 → 북부 차량 약 40~50분 소요)</p>
+  
+  <div class="timeline">
+    <div class="time-block">
+      <div class="time-title">10:00 ~ 12:00 | 빈펄 사파리 (핵심 위주 가볍게)</div>
+      <div class="time-desc">오픈 시간에 맞춰 서두르지 않고 리조트 조식 후 여유롭게 이동합니다. 에어컨이 나오는 <strong>사파리 버스(맹수 구역 투어)</strong>와 기린 먹이주기 등 핵심 포인트만 2시간 내외로 관람합니다.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">12:30 ~ 14:30 | 빈원더스 이동 &amp; 아쿠아리움(씨 쉘)</div>
+      <div class="time-desc">가장 더운 한낮에는 거북이 모양의 대형 실내 아쿠아리움 <strong>'씨 쉘(The Sea Shell)'</strong>에서 더위를 피하며 관람합니다. 내부 인어공주 쇼 및 피딩(먹이주기) 공연 시간을 입장 직후 확인하세요.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">14:30 ~ 17:30 | 빈원더스 어트랙션 &amp; 실내 휴식</div>
+      <div class="time-desc">도윤이 키에 맞는 놀이기구와 퍼레이드를 즐깁니다. (워터파크는 남부 혼똔섬 일정에 있으므로 생략 가능)</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">18:00 ~ 20:30 | 그랜드 월드 (저녁 식사 &amp; 야경)</div>
+      <div class="time-desc">빈원더스 바로 옆 그랜드 월드로 이동해 저녁 식사 후 베네치아풍 운하 야경을 가볍게 산책합니다. 밤 9시 30분 분수쇼는 도윤이 컨디션에 따라 유동적으로 결정하세요.</div>
+    </div>
+  </div>
+
+  <h3>❄️ 중간중간 더위 피하는 에어컨 휴식 명당</h3>
+  <div class="rest-grid">
+    <div class="rest-card">
+      <strong>1. 사파리 - 기린 레스토랑 (Giraffe Restaurant)</strong>
+      사파리 버스 탑승 후 시원한 음료와 간식을 마시며 기린을 가까이서 볼 수 있는 휴식처입니다.
+    </div>
+    <div class="rest-card">
+      <strong>2. 아쿠아리움 - 딥씨 레스토랑 (Deep Sea Restaurant)</strong>
+      초대형 메인 수조 바로 옆 테이블에서 물고기를 구경하며 에어컨 바람 아래 식사와 휴식을 동시에 해결할 수 있습니다.
+    </div>
+    <div class="rest-card">
+      <strong>3. 빈원더스 판타지 월드 - 실내 키즈카페 (The Temple of Isis)</strong>
+      에어컨이 빵빵한 대형 실내 놀이터로, 도윤이가 노는 동안 부모님이 다리를 쉬기에 최적입니다.
+    </div>
+    <div class="rest-card">
+      <strong>4. 빈원더스 대관람차 &amp; 정문 하이랜드 커피</strong>
+      대관람차 곤돌라는 내부에 에어컨이 가동되며, 출구 상가 거리의 하이랜드 커피에서 연유 커피로 재정비하기 좋습니다.
+    </div>
+  </div>
+
+  <div class="tip-box">
+    💡 <strong>현장 팁:</strong> 빈원더스 입장 직후 정문 안내소에서 <strong>한국어 지류 지도</strong>를 챙기시면 식당과 실내 키즈카페 위치를 바로 찾기 편합니다.
+  </div>
+</section>
+
+<section>
+  <h2>🔗 3. 데이터 연결 시 바로가기 링크</h2>
+  <p style="font-size:0.86rem; color:#64748b; margin-bottom:12px;">※ 모바일 데이터나 리조트 와이파이가 연결된 상태에서 터치하면 해당 페이지/지도로 바로 이동합니다.</p>
+  <div class="link-list">
+    <a class="link-btn" href="https://www.klook.com/ko/activity/11989-vinwonders-phu-quoc-ticket/" target="_blank" rel="noopener">
+      <div>
+        🎟️ 클룩(Klook) 빈원더스 + 사파리 콤보 예매
+        <span class="sub">전날 저녁 컨디션 확인 후 1일 콤보(성인 2, 아동 1) 결제용</span>
+      </div>
+      <span class="arrow">열기 ↗</span>
+    </a>
+    <a class="link-btn" href="https://www.klook.com/ko/activity/20750-sun-world-hon-thom-cable-car-ticket/" target="_blank" rel="noopener">
+      <div>
+        🚡 클룩(Klook) 남부 혼똔섬 케이블카 + 런치 뷔페
+        <span class="sub">남부 투어 일정 예매용 (아쿠아토피아 워터파크 포함)</span>
+      </div>
+      <span class="arrow">열기 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Vinpearl+Safari+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 빈펄 사파리 푸꾸옥
+        <span class="sub">북부 1일차 첫 번째 목적지 위치 및 소요시간 확인</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=VinWonders+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 빈원더스 푸꾸옥 (아쿠아리움 씨 쉘)
+        <span class="sub">북부 1일차 메인 테마파크 위치 확인</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Grand+World+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 그랜드 월드 푸꾸옥
+        <span class="sub">북부 1일차 저녁 식사 및 야경 산책 코스</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=SOL+by+Melia+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        🏨 구글 지도: 솔 바이 멜리아 푸꾸옥 (숙소)
+        <span class="sub">택시 기사님께 목적지 보여줄 때 유용</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  즐겁고 안전한 푸꾸옥 가족 여행 되세요! 🌴
+</footer>
+
+</body>
+</html>
