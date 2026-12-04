@@ -108,38 +108,92 @@
   .flight-row:first-of-type { border-top: none; }
   .checklist { list-style: none; }
   .checklist li {
-    padding: 10px 12px;
+    padding: 12px;
     border-bottom: 1px solid var(--border);
     display: flex;
     align-items: flex-start;
+    justify-content: space-between;
     gap: 10px;
     font-size: 0.93rem;
+    transition: background-color 0.2s;
   }
   .checklist li:last-child { border-bottom: none; }
+  .checklist li.confirmed {
+    background-color: #f8fafc;
+  }
+  .checklist li.confirmed .item-title {
+    color: #64748b;
+    text-decoration: line-through;
+  }
+  .check-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1;
+  }
   .checklist input[type="checkbox"] {
-    width: 18px;
-    height: 18px;
+    width: 19px;
+    height: 19px;
     margin-top: 3px;
     accent-color: var(--primary);
     flex-shrink: 0;
+    cursor: pointer;
   }
   .status-done {
     color: #059669;
     font-weight: 700;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     background: #ecfdf5;
     padding: 2px 7px;
     border-radius: 6px;
     margin-left: 4px;
+    display: inline-block;
   }
   .status-pending {
     color: var(--accent);
     font-weight: 700;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     background: #fffbeb;
     padding: 2px 7px;
     border-radius: 6px;
     margin-left: 4px;
+    display: inline-block;
+  }
+  .btn-confirm {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.15s;
+  }
+  .btn-confirm.ready {
+    background-color: var(--primary);
+    color: #fff;
+    box-shadow: 0 2px 4px rgba(15, 118, 110, 0.25);
+  }
+  .btn-confirm.disabled {
+    background-color: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+  }
+  .btn-confirm.undo {
+    background-color: #f1f5f9;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+  }
+  .save-notice {
+    font-size: 0.8rem;
+    color: var(--primary);
+    background: var(--primary-light);
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
   }
   .timeline { border-left: 3px solid var(--primary); padding-left: 16px; margin-left: 6px; }
   .time-block { position: relative; margin-bottom: 18px; }
@@ -268,28 +322,70 @@
   </div>
 
   <h3>✅ 출국 전 준비 및 결제 세팅 체크리스트</h3>
-  <ul class="checklist">
-    <li>
-      <input type="checkbox" checked>
-      <div><strong>항공 E-티켓 &amp; 호텔 바우처 수령</strong> <span class="status-done">완료</span><br>
-      <span style="font-size:0.85rem; color:#475569;">영문명·여권정보 일치 확인 완료. 스마트폰 갤러리(오프라인)에 캡처본 보관.</span></div>
+  <ul class="checklist" id="checklist">
+    <li class="confirmed">
+      <div class="check-left">
+        <input type="checkbox" checked disabled>
+        <div>
+          <strong class="item-title">항공 E-티켓 &amp; 호텔 바우처 수령</strong> <span class="status-done">확정 완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">영문명·여권정보 일치 확인 완료. 스마트폰 갤러리(오프라인)에 캡처본 보관.</span>
+        </div>
+      </div>
     </li>
-    <li>
-      <input type="checkbox" checked>
-      <div><strong>결제 수단 세팅 (클룩 · 그랩 · 오프라인 NFC)</strong> <span class="status-done">완료</span><br>
-      <span style="font-size:0.85rem; color:#475569;">• 클룩: 해외결제 카드 등록 완료 / 그랩: 카카오페이 연결 완료 (비상 카드 1장 보조 등록 권장)<br>• 현장 결제: 카카오페이 해외 NFC 등록 완료 (카카오페이 앱 먼저 실행 후 단말기 접촉)</span></div>
+    <li class="confirmed">
+      <div class="check-left">
+        <input type="checkbox" checked disabled>
+        <div>
+          <strong class="item-title">결제 수단 세팅 (클룩 · 그랩 · 오프라인 NFC)</strong> <span class="status-done">확정 완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">• 클룩: 해외결제 카드 등록 완료 / 그랩: 카카오페이 연결 완료 (비상 카드 1장 보조 등록 권장)<br>• 현장 결제: 카카오페이 해외 NFC 등록 완료 (카카오페이 앱 먼저 실행 후 단말기 접촉)</span>
+        </div>
+      </div>
     </li>
-    <li>
-      <input type="checkbox">
-      <div><strong>투어 티켓 결제 (북부 콤보 &amp; 남부 혼똔섬 케이블카+뷔페)</strong> <span class="status-pending">장바구니</span><br>
-      <span style="font-size:0.85rem; color:#475569;">현지 도착 후 날씨와 도윤이 컨디션 확인 뒤 <strong>각 방문 전날 저녁</strong> 클룩에서 결제 (키 100~139cm 아동 요금).</span></div>
+    <li data-id="tour-north" data-default-label="장바구니">
+      <div class="check-left">
+        <input type="checkbox" onchange="onCheckToggle(this)">
+        <div>
+          <strong class="item-title">2일차 북부 투어 결제 (빈원더스 + 사파리 1일 콤보)</strong> <span class="status-pending badge">장바구니</span><br>
+          <span style="font-size:0.85rem; color:#475569;">현지 도착 후 날씨와 도윤이 컨디션 확인 뒤 <strong>1일차 밤(12/16)</strong> 클룩에서 결제 (키 100~139cm 아동 요금).</span>
+        </div>
+      </div>
+      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
     </li>
-    <li>
-      <input type="checkbox">
-      <div><strong>출국 전 최종 점검</strong><br>
-      <span style="font-size:0.85rem; color:#475569;">• 여권 3인 실물 및 유효기간(6개월 이상) / 로밍·eSIM 개통<br>• 도윤이 상비약(해열제, 지사제, 소화제, 밴드), 래시가드, 아쿠아슈즈, 방수팩, 모자, 선크림</span></div>
+    <li data-id="tour-south" data-default-label="장바구니">
+      <div class="check-left">
+        <input type="checkbox" onchange="onCheckToggle(this)">
+        <div>
+          <strong class="item-title">3일차 남부 투어 결제 (혼똔섬 케이블카 + 런치 뷔페)</strong> <span class="status-pending badge">장바구니</span><br>
+          <span style="font-size:0.85rem; color:#475569;"><strong>2일차 밤(12/17)</strong> 컨디션 확인 후 패밀리 프로모션(성인 2, 아동 1) 클룩 결제.</span>
+        </div>
+      </div>
+      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
+    </li>
+    <li data-id="passport-sim" data-default-label="미완료">
+      <div class="check-left">
+        <input type="checkbox" onchange="onCheckToggle(this)">
+        <div>
+          <strong class="item-title">여권 3인(유효기간 6개월↑) 및 로밍·eSIM 준비</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">출국 전 여권 실물 챙기기 및 현지 데이터(로밍 또는 유심/eSIM) 개통 완료.</span>
+        </div>
+      </div>
+      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
+    </li>
+    <li data-id="packing-kids" data-default-label="미완료">
+      <div class="check-left">
+        <input type="checkbox" onchange="onCheckToggle(this)">
+        <div>
+          <strong class="item-title">도윤이 상비약 및 물놀이 짐 싸기</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">해열제, 지사제, 소화제, 밴드, 래시가드, 아쿠아슈즈, 방수팩, 모자, 선크림.</span>
+        </div>
+      </div>
+      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
     </li>
   </ul>
+  <div class="save-notice">
+    <span>💡 체크박스를 누른 뒤 우측 <strong>[확정]</strong>을 누르면 현재 기기에 상태가 저장됩니다.</span>
+    <span id="save-status" style="font-weight:700;"></span>
+  </div>
 </section>
 
 <section>
@@ -385,73 +481,4 @@
     </div>
     <div class="time-block">
       <div class="time-title">14:00 ~ 16:00 | 오후 물놀이 &amp; 엑소티카 파크 가볍게 둘러보기</div>
-      <div class="time-desc">오후 물놀이를 이어가거나 샤워 후 옷을 갈아입고, 테마파크 구역(엑소티카 파크)을 가볍게 산책한 뒤 케이블카를 타고 본섬(선셋 타운)으로 복귀합니다.</div>
-    </div>
-    <div class="time-block">
-      <div class="time-title">16:30 ~ 19:30 | 선셋 타운 산책, 키스 브릿지 &amp; 저녁 식사</div>
-      <div class="time-desc">지중해풍 건물들이 예쁜 <strong>선셋 타운(Sunset Town)</strong>과 해상 다리 <strong>키스 브릿지(Kiss Bridge)</strong>에서 일몰(보통 17:40~18:00경)을 감상하고, 바다 앞 레스토랑 또는 부이페스트(VUI-Fest) 야시장에서 저녁을 먹고 숙소로 복귀합니다.</div>
-    </div>
-  </div>
-
-  <div class="tip-box">
-    💡 <strong>남부 투어 준비 팁:</strong><br>
-    • <strong>케이블카 운행 시간 점검:</strong> 혼똔섬 케이블카는 중간 점심시간(보통 11:30~13:30 사이 약 1~2시간)에 운행을 잠시 중단할 수 있으므로, <strong>오전 10시 전후</strong>에 탑승해 섬으로 들어가시는 것이 가장 좋습니다.<br>
-    • <strong>준비물:</strong> 래시가드, 아쿠아슈즈(바닥이 뜨거우므로 필수), 스마트폰 방수팩, 여벌 옷, 수건(리조트 비치타월 대여 또는 지참).
-  </div>
-</section>
-
-<section>
-  <h2>🔗 5. 구글 맵 동선 및 예매 바로가기 링크</h2>
-  <p style="font-size:0.86rem; color:#64748b; margin-bottom:12px;">※ 데이터나 와이파이가 연결된 상태에서 터치하면 구글 맵 길찾기 및 예매 페이지가 열립니다.</p>
-  <div class="link-list">
-    <a class="link-btn highlight" href="https://www.google.com/maps/dir/?api=1&origin=Phu+Quoc+International+Airport&destination=SOL+by+Melia+Phu+Quoc&travelmode=driving" target="_blank" rel="noopener">
-      <div>
-        🗺️ [1일차 동선] 푸꾸옥 공항 → 솔 바이 멜리아 길찾기
-        <span class="sub">차량 약 7~10분(5.3km) 경로 확인 및 택시 기사 제시용</span>
-      </div>
-      <span class="arrow">동선 ↗</span>
-    </a>
-    <a class="link-btn highlight" href="https://www.google.com/maps/dir/?api=1&origin=SOL+by+Melia+Phu+Quoc&destination=VinWonders+Phu+Quoc&waypoints=Vinpearl+Safari+Phu+Quoc&travelmode=driving" target="_blank" rel="noopener">
-      <div>
-        🗺️ [2일차 동선] 숙소 → 빈펄 사파리 → 빈원더스 길찾기
-        <span class="sub">중부 리조트에서 북부 투어 전체 이동 경로 한눈에 보기</span>
-      </div>
-      <span class="arrow">동선 ↗</span>
-    </a>
-    <a class="link-btn highlight" href="https://www.google.com/maps/dir/?api=1&origin=SOL+by+Melia+Phu+Quoc&destination=Sun+World+Hon+Thom+Nature+Park&travelmode=driving" target="_blank" rel="noopener">
-      <div>
-        🗺️ [3일차 동선] 숙소 → 남부 혼똔섬 케이블카역 길찾기
-        <span class="sub">차량 약 20~25분 소요 · 그랩 호출 및 경로 확인용</span>
-      </div>
-      <span class="arrow">동선 ↗</span>
-    </a>
-    <a class="link-btn" href="https://www.klook.com/ko/activity/11989-vinwonders-phu-quoc-ticket/" target="_blank" rel="noopener">
-      <div>
-        🎟️ 클룩(Klook) 빈원더스 + 사파리 콤보 예매 (2일차용)
-        <span class="sub">1일차 밤 컨디션 확인 후 1일 콤보(성인 2, 아동 1) 결제</span>
-      </div>
-      <span class="arrow">열기 ↗</span>
-    </a>
-    <a class="link-btn" href="https://www.klook.com/ko/activity/20750-sun-world-hon-thom-cable-car-ticket/" target="_blank" rel="noopener">
-      <div>
-        🚡 클룩(Klook) 남부 혼똔섬 케이블카 + 런치 뷔페 (3일차용)
-        <span class="sub">2일차 밤 컨디션 확인 후 패밀리 프로모션(성인 2, 아동 1) 결제</span>
-      </div>
-      <span class="arrow">열기 ↗</span>
-    </a>
-    <a class="link-btn" href="https://maps.google.com/?q=Sunset+Town+Phu+Quoc" target="_blank" rel="noopener">
-      <div>
-        📍 구글 지도: 선셋 타운 &amp; 키스 브릿지 (3일차 저녁)
-        <span class="sub">일몰 감상 및 저녁 식사 장소 위치 확인</span>
-      </div>
-      <span class="arrow">지도 ↗</span>
-    </a>
-  </div>
-</section>
-
-<footer>
-  즐겁고 안전한 푸꾸옥 가족 여행 되세요! 🌴
-</footer>
-
-</body>
-</html>
+      <div class="time-desc">오후 물놀이를 이어가거나 샤워 후 옷을 갈아입고, 테마파크 구역(엑소티카 파크)을 가볍게 산책한 뒤 케이블카를 타고 본섬(선셋 타운
