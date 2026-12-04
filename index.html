@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>푸꾸옥 가족 여행 수첩 (항공·숙소 & 1~3일차 일정)</title>
+<title>푸꾸옥 가족 여행 수첩 (전체 3박 5일 완성본)</title>
 <style>
   :root {
     --primary: #0f766e;
@@ -11,6 +11,8 @@
     --accent: #d97706;
     --blue: #0369a1;
     --blue-light: #f0f9ff;
+    --purple: #6d28d9;
+    --purple-light: #f5f3ff;
     --bg: #f8fafc;
     --card: #ffffff;
     --text: #1e293b;
@@ -227,6 +229,24 @@
     font-size: 0.89rem;
     margin-top: 12px;
   }
+  .ride-box {
+    background: var(--purple-light);
+    border: 1px solid #ddd6fe;
+    border-radius: 10px;
+    padding: 13px 15px;
+    margin-top: 12px;
+    font-size: 0.89rem;
+  }
+  .ride-box h4 {
+    color: var(--purple);
+    font-size: 0.94rem;
+    margin-bottom: 6px;
+  }
+  .ride-box ul {
+    padding-left: 18px;
+    margin-top: 4px;
+  }
+  .ride-box li { margin-bottom: 4px; }
   .rest-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -241,6 +261,23 @@
     font-size: 0.9rem;
   }
   .rest-card strong { color: #0f172a; display: block; margin-bottom: 3px; }
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+    margin-top: 8px;
+  }
+  .compare-table th, .compare-table td {
+    border: 1px solid var(--border);
+    padding: 9px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .compare-table th {
+    background: #f1f5f9;
+    color: #0f172a;
+    font-weight: 700;
+  }
   .link-list { display: flex; flex-direction: column; gap: 10px; }
   .link-btn {
     display: flex;
@@ -282,7 +319,7 @@
   <p>솔 바이 멜리아 푸꾸옥 에어텔 | 김경호 · 전미진 · 김도윤 (성인 2, 소아 1)</p>
   <div class="badge-row">
     <span class="badge-offline">📅 2026.12.16(수) ~ 12.20(일)</span>
-    <span class="badge-offline">✈️ 오프라인 열람 지원</span>
+    <span class="badge-offline">✈️ 오프라인 열람 지원 (최종 완성본)</span>
   </div>
 </header>
 
@@ -341,12 +378,22 @@
         </div>
       </div>
     </li>
+    <li data-id="esim-setup" data-default-label="미완료">
+      <div class="check-left">
+        <input type="checkbox" onchange="onCheckToggle(this)">
+        <div>
+          <strong class="item-title">베트남 eSIM 사전 구매 및 스마트폰 등록 (QR 스캔)</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">출국 전 집(와이파이 환경)에서 QR코드 스캔해 미리 등록해 두고, 푸꾸옥 착륙 직후 기존 유심 데이터는 끄고 <strong>eSIM 데이터 로밍만 활성화</strong> (그랩 즉시 호출용).</span>
+        </div>
+      </div>
+      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
+    </li>
     <li data-id="tour-north" data-default-label="장바구니">
       <div class="check-left">
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
           <strong class="item-title">2일차 북부 투어 결제 (빈원더스 + 사파리 1일 콤보)</strong> <span class="status-pending badge">장바구니</span><br>
-          <span style="font-size:0.85rem; color:#475569;">현지 도착 후 날씨와 도윤이 컨디션 확인 뒤 <strong>1일차 밤(12/16)</strong> 클룩에서 결제 (키 100~139cm 아동 요금).</span>
+          <span style="font-size:0.85rem; color:#475569;">현지 도착 후 날씨와 도윤이 컨디션 확인 뒤 <strong>1일차 밤(12/16)</strong> 결제 (키 121cm 아동 요금).</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
@@ -356,17 +403,17 @@
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
           <strong class="item-title">3일차 남부 투어 결제 (혼똔섬 케이블카 + 런치 뷔페)</strong> <span class="status-pending badge">장바구니</span><br>
-          <span style="font-size:0.85rem; color:#475569;"><strong>2일차 밤(12/17)</strong> 컨디션 확인 후 패밀리 프로모션(성인 2, 아동 1) 클룩 결제.</span>
+          <span style="font-size:0.85rem; color:#475569;"><strong>2일차 밤(12/17)</strong> 컨디션 확인 후 패밀리 프로모션(성인 2, 아동 1) 결제.</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
     </li>
-    <li data-id="passport-sim" data-default-label="미완료">
+    <li data-id="passport-check" data-default-label="미완료">
       <div class="check-left">
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
-          <strong class="item-title">여권 3인(유효기간 6개월↑) 및 로밍·eSIM 준비</strong> <span class="status-pending badge">미완료</span><br>
-          <span style="font-size:0.85rem; color:#475569;">출국 전 여권 실물 챙기기 및 현지 데이터(로밍 또는 유심/eSIM) 개통 완료.</span>
+          <strong class="item-title">여권 3인 실물 및 유효기간(6개월 이상) 확인</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">김경호·전미진·김도윤 여권 실물 지참 및 입국일 기준 유효기간 6개월 이상 잔여 확인.</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
@@ -375,8 +422,8 @@
       <div class="check-left">
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
-          <strong class="item-title">도윤이 상비약 및 물놀이 짐 싸기</strong> <span class="status-pending badge">미완료</span><br>
-          <span style="font-size:0.85rem; color:#475569;">해열제, 지사제, 소화제, 밴드, 래시가드, 아쿠아슈즈, 방수팩, 모자, 선크림.</span>
+          <strong class="item-title">도윤이 상비약 및 물놀이·귀국 편 의류 짐 싸기</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">해열제, 지사제, 소화제, 밴드, 래시가드, 아쿠아슈즈, 방수팩, 모자, 선크림, 인천 새벽 도착 시 입을 외투.</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
@@ -429,12 +476,22 @@
     </div>
     <div class="time-block">
       <div class="time-title">14:30 ~ 17:30 | 빈원더스 어트랙션 &amp; 실내 휴식</div>
-      <div class="time-desc">도윤이 키에 맞는 놀이기구와 퍼레이드를 즐깁니다. (워터파크는 내일 남부 혼똔섬 일정에 있으므로 생략 가능)</div>
+      <div class="time-desc">도윤이 키(121cm)에 맞는 놀이기구와 퍼레이드를 즐깁니다. (워터파크는 내일 남부 혼똔섬 일정에 있으므로 생략 가능)</div>
     </div>
     <div class="time-block">
       <div class="time-title">18:00 ~ 20:30 | 그랜드 월드 (저녁 식사 &amp; 야경)</div>
       <div class="time-desc">빈원더스 바로 옆 그랜드 월드로 이동해 저녁 식사 후 베네치아풍 운하 야경을 산책합니다. 밤 9시 30분 분수쇼는 도윤이 컨디션에 따라 유동적으로 결정하세요.</div>
     </div>
+  </div>
+
+  <div class="ride-box">
+    <h4>🎢 도윤이(키 121cm) 빈원더스 탑승 가능 놀이기구</h4>
+    <p style="font-size:0.84rem; color:#4c1d95;">주요 스릴 기구 기준선이 <strong>120cm</strong>이므로 운동화 착용 시 120cm 초과 기구까지 여유 있게 탑승 가능합니다!</p>
+    <ul>
+      <li><strong>120cm 초과 스릴 기구:</strong> 자이언트 파이톤 스트러글, 이글 소어 글라이더, 시발바 드롭, 아마존 볼케이노</li>
+      <li><strong>100~110cm 초과 가족 기구:</strong> 드래곤의 저주(패밀리 코스터), 서부 급류열차, 바이킹 리버 래피즈, 알라딘의 궁전 여행, 보안관 아카데미, 대관람차</li>
+      <li><em>(탑승 불가: 130cm↑ 오벨리스크·이카루스 레이스, 140cm↑ 제우스의 분노·토르의 모험)</em></li>
+    </ul>
   </div>
 
   <h3>❄️ 북부 코스 중간중간 에어컨 휴식 명당</h3>
@@ -469,24 +526,32 @@
   <div class="timeline">
     <div class="time-block">
       <div class="time-title">09:30 ~ 10:30 | 숙소 출발 → 선셋 타운(안토이역) 도착</div>
-      <div class="time-desc">리조트 조식 후 수영복(래시가드)을 안에 받쳐 입고 출발합니다. 안토이(An Thoi) 케이블카 역에서 클룩 QR코드를 스캔해 탑승합니다. (편도 약 15~20분, 바다 위 절경 감상)</div>
+      <div class="time-desc">리조트 조식 후 수영복(래시가드)을 안에 받쳐 입고 출발합니다. 안토이(An Thoi) 케이블카 역에서 QR코드를 스캔해 탑승합니다. (편도 약 15~20분, 바다 위 절경 감상)</div>
     </div>
     <div class="time-block">
       <div class="time-title">10:30 ~ 12:30 | 아쿠아토피아 워터파크 (오전 물놀이)</div>
-      <div class="time-desc">혼똔섬 도착 후 라커에 짐을 보관하고 도윤이 키(100~139cm)에 맞는 키즈풀, 유수풀, 슬라이드를 신나게 즐깁니다.</div>
+      <div class="time-desc">혼똔섬 도착 후 라커에 짐을 보관하고 도윤이 키(121cm)에 맞는 슬라이드, 키즈풀, 유수풀을 신나게 즐깁니다.</div>
     </div>
     <div class="time-block">
       <div class="time-title">12:30 ~ 14:00 | 망고 레스토랑 런치 뷔페 (식사 및 휴식)</div>
       <div class="time-desc">패밀리 프로모션 콤보에 포함된 <strong>망고 레스토랑(Mango Restaurant) 뷔페</strong>에서 물놀이 후 허기진 배를 채우고 에어컨 아래서 충분히 휴식합니다. (보통 11:30~14:30 운영)</div>
     </div>
     <div class="time-block">
-      <div class="time-title">14:00 ~ 16:00 | 오후 물놀이 &amp; 엑소티카 파크 가볍게 둘러보기</div>
-      <div class="time-desc">오후 물놀이를 이어가거나 샤워 후 옷을 갈아입고, 테마파크 구역(엑소티카 파크)을 가볍게 산책한 뒤 케이블카를 타고 본섬(선셋 타운)으로 복귀합니다.</div>
+      <div class="time-title">14:00 ~ 16:00 | 오후 물놀이 &amp; 엑소티카 파크 전망대</div>
+      <div class="time-desc">오후 물놀이를 이어가거나 샤워 후 옷을 갈아입고, 엑소티카 파크 전망 타워(이글 아이)를 탄 뒤 케이블카로 본섬(선셋 타운)으로 복귀합니다.</div>
     </div>
     <div class="time-block">
       <div class="time-title">16:30 ~ 19:30 | 선셋 타운 산책, 키스 브릿지 &amp; 저녁 식사</div>
       <div class="time-desc">지중해풍 건물들이 예쁜 <strong>선셋 타운(Sunset Town)</strong>과 해상 다리 <strong>키스 브릿지(Kiss Bridge)</strong>에서 일몰(보통 17:40~18:00경)을 감상하고, 바다 앞 레스토랑 또는 부이페스트(VUI-Fest) 야시장에서 저녁을 먹고 숙소로 복귀합니다.</div>
     </div>
+  </div>
+
+  <div class="ride-box">
+    <h4>🌊 도윤이(키 121cm) 썬월드 혼똔섬 탑승 가능 시설</h4>
+    <ul>
+      <li><strong>아쿠아토피아 워터파크:</strong> <strong>파이썬 플런지</strong>(120cm 이상 바디 슬라이드 · 121cm 통과!), 타이판 및 가족용 보트 슬라이드, 키즈풀, 유수풀</li>
+      <li><strong>엑소티카 파크:</strong> <strong>이글 아이(Eagle Eye)</strong>(120m 상공 회전 전망 타워 · 가족 추천 1순위)</li>
+    </ul>
   </div>
 
   <div class="tip-box">
@@ -497,7 +562,84 @@
 </section>
 
 <section>
-  <h2>🔗 5. 구글 맵 동선 및 예매 바로가기 링크</h2>
+  <h2>🛍️ 5. 4일차 일정: 체크아웃, 시내 쇼핑·마사지 &amp; 귀국 (12/19 토)</h2>
+  <p style="font-size:0.88rem; color:#475569; margin-bottom:14px;">정오 체크아웃 후 리조트 수영장 이용 및 시내(즈엉동) 쇼핑·마사지를 마치고, <strong>20:00 리조트 공항 샌딩 셔틀</strong>로 공항에 이동하는 일정입니다.</p>
+  
+  <div class="timeline">
+    <div class="time-block">
+      <div class="time-title">08:30 ~ 12:00 | 조식, 짐 패킹 및 12:00 체크아웃</div>
+      <div class="time-desc">리조트 조식 후 캐리어 짐을 모두 싸서 <strong>12:00 정각 체크아웃</strong> 후 벨 데스크에 캐리어를 맡깁니다. (수영복과 갈아입을 옷만 별도 가방에 보관)</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">12:00 ~ 14:30 | 리조트 수영장 &amp; 피트니스/스파 샤워</div>
+      <div class="time-desc">점심 식사 후 마지막 리조트 수영장을 여유롭게 즐긴 뒤, 리조트 내 공용 샤워실에서 깔끔하게 씻고 옷을 갈아입습니다.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">14:30 ~ 16:30 | 시내(즈엉동) 이동 &amp; 킹콩마트 쇼핑</div>
+      <div class="time-desc">그랩(약 15~20분)으로 중부 시내 <strong>킹콩마트(King Kong Mart)</strong>에 이동해 망고 젤리, 캐슈넛, 후추, 커피 등 기념품을 쇼핑합니다. (카카오페이 NFC 결제 가능)</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">16:30 ~ 17:30 | 즈엉동 야시장 초입 구경 &amp; 이른 저녁 식사</div>
+      <div class="time-desc">야시장 분위기를 가볍게 둘러보고 쌀국수, 분짜, 반미, 꼬치구이 등 가족 모두 편하게 먹을 수 있는 메뉴로 저녁을 해결합니다.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">17:30 ~ 19:00 | 가족 마사지 (90분)</div>
+      <div class="time-desc">시내 스파에서 성인 전신 마사지와 <strong>도윤이 어린이 성장/발 마사지</strong>를 함께 받으며 여행 피로를 풉니다. (쇼핑백은 스파 데스크에 보관)</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">19:00 ~ 20:15 | 리조트 복귀 → 20:00 공항 샌딩 셔틀 탑승</div>
+      <div class="time-desc">그랩으로 리조트에 돌아와(19:30 전후 도착) 맡겨둔 캐리어와 쇼핑 짐을 합친 뒤, 예약된 <strong>20:00 공항 드롭 셔틀</strong>을 타고 푸꾸옥 공항(PQC)으로 이동합니다.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">20:15 ~ 22:20 | 출국 수속 및 인천행 탑승 (ZE582)</div>
+      <div class="time-desc">위탁수하물(1인당 15kg) 수속 및 출국 심사 후 <strong>22:20 푸꾸옥 출발 → 다음 날(12/20 일) 05:30 인천 도착</strong>.</div>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    💡 <strong>4일차 운영 팁:</strong><br>
+    • <strong>시간 엄수:</strong> 리조트 공항 샌딩 버스가 <strong>20:00 정각</strong>에 출발하므로, 늦어도 <strong>19:00</strong>에는 마사지를 마치고 시내에서 리조트행 그랩을 호출하셔야 안전합니다.<br>
+    • <strong>수하물 무게 배분:</strong> 킹콩마트에서 구매한 젤리·커피·액체류(소스 등)는 1인당 15kg 위탁수하물 한도에 맞춰 캐리어에 나눠 담아주세요.
+  </div>
+</section>
+
+<section>
+  <h2>💳 6. 투어 입장권 구매처 비교 (성인 2 + 소아 1 기준)</h2>
+  <p style="font-size:0.85rem; color:#475569; margin-bottom:8px;">※ 모든 플랫폼이 발권 후 환불 불가이므로, 한국에서 미리 사두기보다 <strong>현지에서 방문 전날 저녁에 결제</strong>하는 것이 가장 안전합니다.</p>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th style="width:24%;">구분</th>
+        <th style="width:26%;">클룩 (Klook)</th>
+        <th style="width:25%;">네이버 / 마이리얼트립</th>
+        <th style="width:25%;">푸꾸옥 카페 제휴</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>북부 1일 콤보</strong><br>(3인 기준)</td>
+        <td><strong>약 21.2~22.5만 원</strong></td>
+        <td>약 21.0~22.9만 원</td>
+        <td>약 22.9만 원</td>
+      </tr>
+      <tr>
+        <td><strong>남부 케이블카+뷔페</strong><br>(3인 기준)</td>
+        <td><strong>약 15.8만 원</strong><br><em>(패밀리 특가)</em></td>
+        <td>약 16.5~17.6만 원</td>
+        <td>약 17.6만 원</td>
+      </tr>
+      <tr>
+        <td><strong>핵심 장점</strong></td>
+        <td>결제 즉시 QR 확정<br>패밀리 특가 최저가</td>
+        <td>네이버페이 포인트 적립·사용 용이</td>
+        <td>카톡 1:1 실시간 상담<br>버기카 등 옵션 편리</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>🔗 7. 구글 맵 동선 및 예매 바로가기 링크</h2>
   <p style="font-size:0.86rem; color:#64748b; margin-bottom:12px;">※ 데이터나 와이파이가 연결된 상태에서 터치하면 구글 맵 길찾기 및 예매 페이지가 열립니다.</p>
   <div class="link-list">
     <a class="link-btn highlight" href="https://www.google.com/maps/dir/?api=1&origin=Phu+Quoc+International+Airport&destination=SOL+by+Melia+Phu+Quoc&travelmode=driving" target="_blank" rel="noopener">
@@ -518,6 +660,13 @@
       <div>
         🗺️ [3일차 동선] 숙소 → 남부 혼똔섬 케이블카역 길찾기
         <span class="sub">차량 약 20~25분 소요 · 그랩 호출 및 경로 확인용</span>
+      </div>
+      <span class="arrow">동선 ↗</span>
+    </a>
+    <a class="link-btn highlight" href="https://www.google.com/maps/dir/?api=1&origin=SOL+by+Melia+Phu+Quoc&destination=King+Kong+Mart+Phu+Quoc&waypoints=Duong+Dong+Night+Market&travelmode=driving" target="_blank" rel="noopener">
+      <div>
+        🗺️ [4일차 동선] 숙소 → 킹콩마트 → 즈엉동 야시장 길찾기
+        <span class="sub">체크아웃 후 시내 쇼핑 및 저녁·마사지 이동 경로</span>
       </div>
       <span class="arrow">동선 ↗</span>
     </a>
