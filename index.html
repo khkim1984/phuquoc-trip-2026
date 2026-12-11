@@ -13,6 +13,8 @@
     --blue-light: #f0f9ff;
     --purple: #6d28d9;
     --purple-light: #f5f3ff;
+    --rose: #be123c;
+    --rose-light: #fff1f2;
     --bg: #f8fafc;
     --card: #ffffff;
     --text: #1e293b;
@@ -265,6 +267,24 @@
     margin-top: 4px;
   }
   .ride-box li { margin-bottom: 4px; }
+  .spot-box {
+    background: var(--rose-light);
+    border: 1px solid #fecdd3;
+    border-radius: 10px;
+    padding: 13px 15px;
+    margin-top: 12px;
+    font-size: 0.89rem;
+  }
+  .spot-box h4 {
+    color: var(--rose);
+    font-size: 0.94rem;
+    margin-bottom: 6px;
+  }
+  .spot-box ul {
+    padding-left: 18px;
+    margin-top: 4px;
+  }
+  .spot-box li { margin-bottom: 5px; }
   .rest-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -342,7 +362,7 @@
 </header>
 
 <section>
-  <h2>🎫 1. 확정 예약 정보 &amp; 수하물·차량 가이드</h2>
+  <h2>🎫 1. 확정 예약 정보 &amp; 수하물·경비·보관 가이드</h2>
   <div class="info-grid">
     <div class="info-card">
       <div class="info-card-header">
@@ -377,15 +397,27 @@
   </div>
 
   <div class="baggage-box">
-    <h4>🧳 32인치 + 24인치 캐리어 &amp; 면세점 양주 2병 수하물 팁</h4>
+    <h4>🧳 32인치 + 24인치 캐리어 &amp; 면세 양주(조니워커 블루 1L + 듀어스 500ml) 팁</h4>
     <ul>
-      <li><strong>무게 및 크기 배분:</strong> 같은 예약번호(<code>M7HMJZ</code>)로 3명 총 <strong>45kg 합산</strong> 적용됩니다. 32인치 캐리어(삼변 합 203cm 이하 통과)에 약 23~26kg, 24인치 캐리어에 약 15~18kg 정도로 나누어 담으세요. <em>(단, 캐리어 1개당 최대 한도 32kg 초과 금지)</em></li>
-      <li><strong>면세점 양주 2병 반입 규칙 (중요):</strong>
-        <br>- <strong>인천공항 출국 시 구매:</strong> 현지 일정을 거친 뒤 푸꾸옥 귀국 보안검색대에서는 기내 반입이 100% 금지됩니다. 반드시 <strong>위탁 캐리어 중앙에 옷·타월로 잘 감싸서</strong> 부쳐야 합니다.
-        <br>- <strong>푸꾸옥 공항 출국 면세점(또는 기내 면세) 구매 시:</strong> 보안검색 통과 후 구매하므로 <strong>기내 직접 휴대 탑승</strong> 가능(무게 합산 제외 및 파손 걱정 없음 · 가장 추천!).
+      <li><strong>무게 및 크기 배분:</strong> 같은 예약번호(<code>M7HMJZ</code>)로 3명 총 <strong>45kg 합산</strong> 적용됩니다. 32인치 캐리어(삼변 합 203cm 이하 통과)에 약 23~26kg, 24인치 캐리어에 약 15~18kg 정도로 나누어 담으세요. <em>(개당 최대 32kg 초과 금지)</em></li>
+      <li><strong>한국 인터넷 면세 양주 이동 순서 (중요):</strong>
+        <br>- <strong>출국 시(12/16):</strong> 인천공항 출국장 면세점 인도장에서 수령 후 <strong>면세 봉투(STEB) 밀봉 상태 그대로 손에 들고</strong> 비행기 탑승 → 푸꾸옥 공항 입국심사 및 세관 통과까지 들고 이동하세요. <em>(베트남 입국 면세 한도: 성인 1인 1.5L 이하 · 부부 1병씩 소지 시 완벽 통과)</em>
+        <br>- <strong>귀국 시(12/19):</strong> 푸꾸옥 출국 보안검색대에서는 기내 반입이 100% 금지됩니다. 반드시 <strong>위탁 캐리어 중앙에 옷·비치타월로 단단히 감싸서</strong> 부치세요.
       </li>
-      <li><strong>현지 그랩(Grab) 차량 선택:</strong> 32인치 + 24인치 캐리어를 모두 실을 때는 일반 4인승(모닝·비오스급) 트렁크에 안 들어가므로, 반드시 <strong>7인승 차량(<code>GrabCar 7-seater</code>)</strong>을 호출하세요.</li>
+      <li><strong>현지 그랩(Grab) 차량 및 수수료 팁:</strong> 32인치+24인치 캐리어 적재 시에는 <strong>7인승 차량(<code>GrabCar 7-seater</code>)</strong>을 호출하세요. 참고로 그랩 앱에 해외 카드(카카오페이 등) 자동결제 시 그랩 자체 해외카드 수수료 약 4%(편도 약 500~700원)가 붙으며, 현금(VND) 결제 시 수수료 0원입니다.</li>
     </ul>
+  </div>
+
+  <div class="info-card" style="margin-top:10px; background:#f8fafc;">
+    <div class="info-card-header">
+      <span>💵 보유 700달러 활용 및 잔돈 안 남기는 환전·결제 전략</span>
+    </div>
+    <div style="font-size:0.87rem; color:#334155;">
+      • <strong>예상 현지 경비 (에어텔·입장권 제외):</strong> 식비·교통·마사지·쇼핑 포함 <strong>약 50~65만 원</strong> 수준 (전체 입장권 포함 70~95만 원 선)<br>
+      • <strong>700달러 분할 환전:</strong> 100달러 신권(파란 띠, 구김·낙서 없는 지폐)만 챙겨가서 공항 또는 중부 환전소에서 <strong>먼저 100달러(약 250만 동)씩만 분할 환전</strong>해 쓰세요. (총 200~300달러 환전 권장, 나머지는 비상금 보관)<br>
+      • <strong>중부 100달러 최고 우대 환전소:</strong> <strong>킹콩마트 본점 바로 앞 <code>141 환전소</code></strong> 또는 즈엉동 시내 <strong><code>로빈슨 펄</code></strong> (방문 시 여권 원본 또는 여권 사진 필수)<br>
+      • <strong>카드 결제 &amp; 마지막 날 잔돈 털기:</strong> 킹콩마트 등 카드 가능 매장은 해외결제 수수료 없는 카드(트래블월렛/트래블로그/SOL트래블/토스뱅크 또는 카카오페이 NFC)로 결제하고, 귀국 날 킹콩마트에서 <strong>"남은 동(VND) 현금 전액 + 부족한 차액은 카드"</strong>로 복합 결제하면 잔돈을 0원으로 털 수 있습니다. *(단말기 통화 선택 시 반드시 현지 통화 <code>VND</code> 선택!)*
+    </div>
   </div>
 
   <h3>✅ 출국 전 준비 및 결제 세팅 체크리스트</h3>
@@ -407,6 +439,26 @@
           <span style="font-size:0.85rem; color:#475569;">• 클룩: 해외결제 카드 등록 완료 / 그랩: 카카오페이 연결 완료 (비상 카드 1장 보조 등록 권장)<br>• 현장 결제: 카카오페이 해외 NFC 등록 완료 (카카오페이 앱 먼저 실행 후 단말기 접촉)</span>
         </div>
       </div>
+    </li>
+    <li data-id="dutyfree-liquor" data-default-label="미완료">
+      <div class="check-left">
+        <input type="checkbox" onchange="onCheckToggle(this)">
+        <div>
+          <strong class="item-title">한국 인터넷 면세점 양주 사전 구매 (조니워커 블루 1L + 듀어스 500ml)</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">출국 2~3일 전 한국 카드로 미리 결제 → 12/16 인천공항 출국장 면세품 인도장에서 수령 (여권·탑승권 지참).</span>
+        </div>
+      </div>
+      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
+    </li>
+    <li data-id="coat-storage" data-default-label="미완료">
+      <div class="check-left">
+        <input type="checkbox" onchange="onCheckToggle(this)">
+        <div>
+          <strong class="item-title">인천공항 외투 보관 예약/확인 (이스타항공 제1터미널)</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">• <strong>짐캐리(T1 지하1층/3층):</strong> 24시간 1벌 3,000원(4벌 10,000원) / <strong>크린업에어(T1 지하1층 서편):</strong> 3박4일 10,000원+추가 1일 2,500원 / <strong>우리짐(사전예약):</strong> 성인 7,900원·아동 5,900원+4일차 이후 1일 1,000원.</span>
+        </div>
+      </div>
+      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
     </li>
     <li data-id="esim-setup" data-default-label="미완료">
       <div class="check-left">
@@ -442,8 +494,8 @@
       <div class="check-left">
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
-          <strong class="item-title">여권 3인 실물 및 유효기간(6개월 이상) 확인</strong> <span class="status-pending badge">미완료</span><br>
-          <span style="font-size:0.85rem; color:#475569;">김경호·전미진·김도윤 여권 실물 지참 및 입국일 기준 유효기간 6개월 이상 잔여 확인.</span>
+          <strong class="item-title">여권 3인 실물 및 유효기간(6개월 이상) + 100달러 신권 확인</strong> <span class="status-pending badge">미완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">김경호·전미진·김도윤 여권 실물 지참 및 100달러 지폐 구김·낙서 여부 점검.</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
@@ -453,7 +505,7 @@
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
           <strong class="item-title">도윤이 상비약 및 물놀이·귀국 편 의류 짐 싸기</strong> <span class="status-pending badge">미완료</span><br>
-          <span style="font-size:0.85rem; color:#475569;">해열제, 지사제, 소화제, 밴드, 래시가드, 아쿠아슈즈, 방수팩, 모자, 선크림, 인천 새벽 도착 시 입을 외투.</span>
+          <span style="font-size:0.85rem; color:#475569;">해열제, 지사제, 소화제, 밴드, 래시가드, 아쿠아슈즈, 방수팩, 모자, 선크림.</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
@@ -469,12 +521,12 @@
   <h2>🛬 2. 1일차 일정: 출국 및 리조트 이동 (12/16 수)</h2>
   <div class="timeline">
     <div class="time-block">
-      <div class="time-title">14:30 ~ 15:00 | 인천국제공항 도착 및 출국 수속</div>
-      <div class="time-desc">이스타항공(ZE581) 출발 2시간 30분 전 공항 도착. 32인치·24인치 위탁수하물 수속(총 45kg 합산 한도) 및 출국 심사 후 탑승 대기.</div>
+      <div class="time-title">14:30 ~ 15:30 | 인천국제공항(T1) 도착, 외투 보관 및 출국 수속</div>
+      <div class="time-desc">이스타항공(ZE581) 출발 2시간 30분 전 공항 도착 → 겨울 외투 보관(짐캐리/크린업에어) → 32인치·24인치 위탁수하물 수속 → 출국 심사 통과 후 <strong>면세품 인도장에서 양주 2병 수령</strong>.</div>
     </div>
     <div class="time-block">
       <div class="time-title">17:20 ~ 21:20 | 인천(ICN) 출발 → 푸꾸옥 공항(PQC) 도착</div>
-      <div class="time-desc">비행시간 약 6시간 소요 (시차: 베트남이 한국보다 2시간 느림). 도착 후 입국 심사 및 수하물 수령.</div>
+      <div class="time-desc">비행시간 약 6시간 소요 (시차: 베트남이 한국보다 2시간 느림). <strong>면세 양주 봉투를 손에 든 채</strong> 입국심사 및 세관 통과 → 수하물 수취대에서 캐리어 수령.</div>
     </div>
     <div class="time-block">
       <div class="time-title">21:50 ~ 22:10 | 공항 → 솔 바이 멜리아 리조트 이동 (약 10분)</div>
@@ -485,7 +537,7 @@
   <div class="warn-box">
     🚕 <strong>공항 → 호텔 이동 동선 및 방법 (중요):</strong><br>
     호텔 바우처상 공항 픽업 서비스가 미포함(<code>Pick up service: -</code>)이며, 리조트 무료 셔틀은 보통 20:00까지만 운행됩니다. 따라서 <strong>그랩(Grab) 택시 이용</strong>이 가장 빠르고 편합니다.<br>
-    1. 공항 입국장 밖으로 나와 횡단보도를 건넌 뒤 <strong>그랩(Grab) 앱</strong>을 켭니다.<br>
+    1. 공항 입국장 밖으로 나와 횡단보도를 건넌 뒤 <strong>그랩(Grab) 앱</strong>을 켭니다. (필요 시 공항 환전소에서 100달러만 우선 환전)<br>
     2. 32인치·24인치 캐리어 적재를 위해 <strong><code>GrabCar 7-seater</code>(7인승 SUV)</strong>를 선택하고 목적지에 <strong><code>SOL by Melia Phu Quoc</code></strong>을 입력해 호출합니다.<br>
     3. 프론트 체크인 시 <strong>성인 2명·도윤이 여권</strong>과 예약번호(<code>SOL 527274</code>)를 제시하고, 12/19(토) 20:00 공항 드롭 셔틀 탑승 위치도 함께 확인해 두세요.
   </div>
@@ -545,7 +597,7 @@
   </div>
 
   <div class="tip-box">
-    💡 <strong>현장 팁:</strong> 빈원더스 입장 직후 정문 안내소에서 <strong>한국어 지류 지도</strong>를 챙기시면 식당과 실내 키즈카페 위치를 바로 찾기 편합니다.
+    💡 <strong>현장 팁:</strong> 빈원더스 입장 직후 정문 안내소에서 <strong>한국어 지류 지도</strong>를 챙기시면 식당과 실내 키즈카페 위치를 바로 찾기 편합니다. (북부 이동 시 빈버스 17·19번은 2026년 유료화 및 그랜드월드 환승이 필요하므로 그랩 이동을 권장합니다.)
   </div>
 </section>
 
@@ -572,7 +624,7 @@
     </div>
     <div class="time-block">
       <div class="time-title">16:30 ~ 19:30 | 선셋 타운 산책, 키스 브릿지 &amp; 저녁 식사</div>
-      <div class="time-desc">지중해풍 건물들이 예쁜 <strong>선셋 타운(Sunset Town)</strong>과 해상 다리 <strong>키스 브릿지(Kiss Bridge)</strong>에서 일몰(보통 17:40~18:00경)을 감상하고, 바다 앞 레스토랑 또는 부이페스트(VUI-Fest) 야시장에서 저녁을 먹고 숙소로 복귀합니다.</div>
+      <div class="time-desc">지중해풍 건물들이 예쁜 <strong>선셋 타운(Sunset Town)</strong>과 해상 다리 <strong>키스 브릿지(Kiss Bridge)</strong>에서 일몰(보통 17:40~18:00경)을 감상하고, 아래 추천 식당에서 저녁 식사 후 숙소로 복귀합니다.</div>
     </div>
   </div>
 
@@ -581,6 +633,13 @@
     <ul>
       <li><strong>아쿠아토피아 워터파크:</strong> <strong>파이썬 플런지</strong>(120cm 이상 바디 슬라이드 · 121cm 통과!), 타이판 및 가족용 보트 슬라이드, 키즈풀, 유수풀</li>
       <li><strong>엑소티카 파크:</strong> <strong>이글 아이(Eagle Eye)</strong>(120m 상공 회전 전망 타워 · 가족 추천 1순위)</li>
+    </ul>
+  </div>
+
+  <div class="spot-box">
+    <h4>🦞 남부 선셋 타운 가족 추천 식당 (아내분 리서치 반영)</h4>
+    <ul>
+      <li><strong>마이 흐엉 레스토랑 (Mai Hương Restaurant 선셋타운점):</strong> 실내 에어컨이 시원하고 매장·화장실이 매우 청결한 가성비 씨푸드 레스토랑입니다. 직원분이 <strong>새우 껍질을 직접 까주어</strong> 도윤이와 먹기 편하며, 흰밥·다진 고기 계란부침·볶음밥·가리비 치즈구이 등 아이 맞춤형 메뉴가 훌륭합니다. <em>(※ 그랩/버기 기사가 다른 곳을 권해도 무시하고 그대로 방문하세요.)</em></li>
     </ul>
   </div>
 
@@ -593,43 +652,53 @@
 
 <section>
   <h2>🛍️ 5. 4일차 일정: 체크아웃, 시내 쇼핑·마사지 &amp; 귀국 (12/19 토)</h2>
-  <p style="font-size:0.88rem; color:#475569; margin-bottom:14px;">정오 체크아웃 후 리조트 수영장 이용 및 시내(즈엉동) 쇼핑·마사지를 마치고, <strong>20:00 리조트 공항 샌딩 셔틀</strong>로 공항에 이동하는 일정입니다.</p>
+  <p style="font-size:0.88rem; color:#475569; margin-bottom:14px;">정오 체크아웃 후 리조트 수영장 이용 및 시내(즈엉동 또는 소나시) 쇼핑·마사지를 마치고 공항으로 이동하는 일정입니다.</p>
   
   <div class="timeline">
     <div class="time-block">
       <div class="time-title">08:30 ~ 12:00 | 조식, 짐 패킹 및 12:00 체크아웃</div>
-      <div class="time-desc">리조트 조식 후 캐리어 짐을 모두 싸서 <strong>12:00 정각 체크아웃</strong> 후 벨 데스크에 캐리어를 맡깁니다. (수영복과 갈아입을 옷만 별도 가방에 보관)</div>
+      <div class="time-desc">리조트 조식 후 32인치·24인치 캐리어 짐을 정리하고 <strong>12:00 정각 체크아웃</strong> 후 벨 데스크에 캐리어를 맡깁니다. (수영복과 갈아입을 옷만 별도 가방에 보관)</div>
     </div>
     <div class="time-block">
       <div class="time-title">12:00 ~ 14:30 | 리조트 수영장 &amp; 피트니스/스파 샤워</div>
       <div class="time-desc">점심 식사 후 마지막 리조트 수영장을 여유롭게 즐긴 뒤, 리조트 내 공용 샤워실에서 깔끔하게 씻고 옷을 갈아입습니다.</div>
     </div>
     <div class="time-block">
-      <div class="time-title">14:30 ~ 16:30 | 시내(즈엉동) 이동 &amp; 킹콩마트 쇼핑</div>
-      <div class="time-desc">그랩(약 15~20분)으로 중부 시내 <strong>킹콩마트(King Kong Mart)</strong>에 이동해 망고 젤리, 캐슈넛, 후추, 커피 등 기념품을 쇼핑합니다. (카카오페이 NFC 결제 가능)</div>
+      <div class="time-title">14:30 ~ 16:30 | 시내(즈엉동) 이동 &amp; 킹콩마트 쇼핑 (+환전)</div>
+      <div class="time-desc">그랩(약 15~20분)으로 중부 <strong>킹콩마트(King Kong Mart)</strong>에 이동해 망고 젤리, 캐슈넛, 후추, 커피 등을 쇼핑합니다. <em>(앞 <code>141 환전소</code> 이용 가능 / 남은 베트남 동 현금 + 카드 복합 결제로 잔돈 0원 털기 추천!)</em></div>
     </div>
     <div class="time-block">
-      <div class="time-title">16:30 ~ 17:30 | 즈엉동 야시장 초입 구경 &amp; 이른 저녁 식사</div>
-      <div class="time-desc">야시장 분위기를 가볍게 둘러보고 쌀국수, 분짜, 반미, 꼬치구이 등 가족 모두 편하게 먹을 수 있는 메뉴로 저녁을 해결합니다.</div>
+      <div class="time-title">16:30 ~ 17:30 | 야시장 &amp; 로컬 식당 이른 저녁 식사</div>
+      <div class="time-desc">즈엉동 야시장 또는 소나시 야시장 인근의 검증된 현지 맛집(아래 참고)에서 가족 모두 편하게 먹을 수 있는 저녁 식사를 합니다.</div>
     </div>
     <div class="time-block">
-      <div class="time-title">17:30 ~ 19:00 | 가족 마사지 (90분)</div>
-      <div class="time-desc">시내 스파에서 성인 전신 마사지와 <strong>도윤이 어린이 성장/발 마사지</strong>를 함께 받으며 여행 피로를 풉니다. (쇼핑백은 스파 데스크에 보관)</div>
+      <div class="time-title">17:30 ~ 19:00 | 출국 전 마무리 마사지 (90분 · 도윤이는 휴식)</div>
+      <div class="time-desc">킹콩마트 도보 1분 거리의 <strong>델루나스파(즈엉동점)</strong> 또는 공항과 가까운 <strong>델루나스파(소나시점)</strong>에서 부모님 마사지를 받습니다. <em>(사전 예약 시 프라이빗 룸을 요청하면 도윤이는 같은 방에서 편히 쉬거나 교대 이용 가능)</em></div>
     </div>
     <div class="time-block">
       <div class="time-title">19:00 ~ 20:15 | 리조트 복귀 → 20:00 공항 샌딩 셔틀 탑승</div>
-      <div class="time-desc">그랩으로 리조트에 돌아와(19:30 전후 도착) 맡겨둔 32인치·24인치 캐리어에 쇼핑 물품을 나눠 담은 뒤, 예약된 <strong>20:00 공항 드롭 셔틀</strong>을 타고 푸꾸옥 공항(PQC)으로 이동합니다.</div>
+      <div class="time-desc">그랩으로 리조트에 돌아와(19:30 전후 도착) 맡겨둔 캐리어에 <strong>조니워커 블루 1L·듀어스 500ml 및 쇼핑 물품</strong>을 옷으로 잘 감싸 넣은 뒤, 예약된 <strong>20:00 공항 드롭 셔틀</strong>을 타고 푸꾸옥 공항(PQC)으로 이동합니다.</div>
     </div>
     <div class="time-block">
-      <div class="time-title">20:15 ~ 22:20 | 출국 수속, 면세 쇼핑 및 인천행 탑승 (ZE582)</div>
-      <div class="time-desc">위탁수하물(총 45kg 합산 한도) 수속 및 출국 심사 후 <strong>푸꾸옥 출국장 면세점(또는 기내 면세)에서 양주 2병 구매</strong> → <strong>22:20 푸꾸옥 출발 → 다음 날(12/20 일) 05:30 인천 도착</strong>.</div>
+      <div class="time-title">20:15 ~ 22:20 | 출국 수속 및 인천행 탑승 (ZE582)</div>
+      <div class="time-desc">위탁수하물(총 45kg 합산 한도) 수속 및 출국 심사 후 <strong>22:20 푸꾸옥 출발 → 다음 날(12/20 일) 05:30 인천 도착</strong> (인천 T1 입국 후 맡겨둔 겨울 외투 수령).</div>
     </div>
+  </div>
+
+  <div class="spot-box">
+    <h4>🍜 4일차 즈엉동 &amp; 소나시 야시장 현지 식당 + 출국 전 스파 리스트</h4>
+    <ul>
+      <li><strong>[즈엉동] 분 꿔이 끼엔-써이:</strong> 푸꾸옥 향토 수제 어묵·오징어 쌀국수 전문점. 국물이 담백해 도윤이도 잘 먹으며 1그릇 약 3,000원대 가성비 맛집입니다.</li>
+      <li><strong>[즈엉동] 신 짜오 시푸드 / 반쎄오꾸오이3:</strong> 신 짜오는 정찰제·깔끔한 위생의 해산물 레스토랑(마늘버터 새우·게살볶음밥 인기), 반쎄오꾸오이3는 자극적이지 않은 분짜·반쎄오 맛집입니다.</li>
+      <li><strong>[소나시] 미스타 씨푸드 (Mr. Seafood):</strong> 야시장 입구 근처의 <strong>실내 에어컨 완비</strong> 식당. 메인 주문 시 계란볶음밥·공심채·김치·망고가 서비스로 나오며 오징어튀김·떡볶이 등 아이 메뉴가 풍부합니다.</li>
+      <li><strong>[출국 전 스파] 델루나스파 (즈엉동점 / 소나시점):</strong> 한국인 사장님 상주, 짐 보관·깔끔한 샤워실·프라이빗 룸 완비. (카카오톡 사전 예약 필수 / 공항 드랍 조건 확인 가능)</li>
+    </ul>
   </div>
 
   <div class="tip-box">
     💡 <strong>4일차 운영 팁:</strong><br>
-    • <strong>시간 엄수:</strong> 리조트 공항 샌딩 버스가 <strong>20:00 정각</strong>에 출발하므로, 늦어도 <strong>19:00</strong>에는 마사지를 마치고 시내에서 리조트행 그랩을 호출하셔야 안전합니다.<br>
-    • <strong>수하물 무게 배분:</strong> 킹콩마트에서 구매한 젤리·커피·액체류(소스 등)는 32인치·24인치 위탁 캐리어에 나누어 담아 총 45kg 한도(개당 32kg 이하)를 맞춰주세요.
+    • <strong>시간 엄수:</strong> 리조트 공항 샌딩 버스가 <strong>20:00 정각</strong>에 출발하므로, 즈엉동 시내 일정 시 늦어도 <strong>19:00</strong>에는 마사지를 마치고 리조트행 그랩을 호출하셔야 안전합니다.<br>
+    • <strong>양주 파손 주의:</strong> 조니워커 블루 1L와 듀어스 500ml는 반드시 위탁 캐리어 정중앙에 비치타월·두꺼운 옷으로 둘둘 말아 넣어주세요.
   </div>
 </section>
 
@@ -714,10 +783,17 @@
       </div>
       <span class="arrow">열기 ↗</span>
     </a>
-    <a class="link-btn" href="https://maps.google.com/?q=Sunset+Town+Phu+Quoc" target="_blank" rel="noopener">
+    <a class="link-btn" href="https://maps.google.com/?q=Mai+Huong+Restaurant+Sunset+Town+Phu+Quoc" target="_blank" rel="noopener">
       <div>
-        📍 구글 지도: 선셋 타운 &amp; 키스 브릿지 (3일차 저녁)
-        <span class="sub">일몰 감상 및 저녁 식사 장소 위치 확인</span>
+        📍 구글 지도: 마이 흐엉 레스토랑 (3일차 남부 저녁)
+        <span class="sub">선셋 타운 실내 에어컨·새우 껍질 손질 서비스 추천 식당</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Deluna+Spa+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 델루나스파 즈엉동점 (4일차 킹콩마트 도보 1분)
+        <span class="sub">출국 전 마사지·짐 보관·샤워실 이용 위치 확인</span>
       </div>
       <span class="arrow">지도 ↗</span>
     </a>
