@@ -267,6 +267,27 @@
     margin-top: 4px;
   }
   .shuttle-box li { margin-bottom: 5px; }
+  .bus-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+    margin: 8px 0;
+    background: #ffffff;
+  }
+  .bus-table th, .bus-table td {
+    border: 1px solid #a7f3d0;
+    padding: 6px 6px;
+    text-align: center;
+  }
+  .bus-table th {
+    background: #d1fae5;
+    color: #065f46;
+    font-weight: 700;
+  }
+  .bus-table tr.highlight-row {
+    background: #fef9c3;
+    font-weight: 700;
+  }
   .ride-box {
     background: var(--purple-light);
     border: 1px solid #ddd6fe;
@@ -563,19 +584,23 @@
 
 <section>
   <h2>🦁 3. 2일차 일정: 북부 투어 (12/17 목)</h2>
-  <p style="font-size:0.88rem; color:#475569; margin-bottom:14px;">도윤이가 좋아하는 <strong>아쿠아리움(씨 쉘)</strong>을 중심으로 체력을 안배한 맞춤 동선입니다. (중부 숙소 → 북부 그랩 차량 약 40~50분 소요)</p>
+  <p style="font-size:0.88rem; color:#475569; margin-bottom:14px;">도윤이가 좋아하는 <strong>아쿠아리움(씨 쉘)</strong>을 중심으로 체력을 안배한 맞춤 동선입니다. (중부 숙소 → 북부 그랩 약 40~50분 / 빈버스 19번 약 1시간 10분 소요)</p>
   
   <div class="timeline">
     <div class="time-block">
-      <div class="time-title">10:00 ~ 12:00 | 빈펄 사파리 (핵심 위주 가볍게)</div>
-      <div class="time-desc">리조트 조식 후 여유롭게 출발합니다. 에어컨이 나오는 <strong>사파리 버스(맹수 구역 투어)</strong>와 기린 먹이주기 등 핵심 포인트만 2시간 내외로 가볍게 관람합니다.</div>
+      <div class="time-title">09:43 ~ 11:00 | 숙소 출발 → 빈펄 사파리 이동 (19번 버스 또는 그랩)</div>
+      <div class="time-desc">리조트 조식 후 솔 바이 멜리아 앞 정류장에서 <strong>빈버스 19번(2회차 09:43 통과 · 당일 입장권 QR 제시 시 무료)</strong>을 타고 종점인 그랜드 월드 T2 정류장(약 10:35 도착)에서 내려 단지 내 무료 순환 셔틀(<code>V2.1 / V3.1 / V4.1</code>)로 환승합니다. *(시간이 안 맞으면 그랩 이용)*</div>
     </div>
     <div class="time-block">
-      <div class="time-title">12:30 ~ 14:30 | 빈원더스 이동 &amp; 아쿠아리움(씨 쉘)</div>
-      <div class="time-desc">가장 더운 한낮에는 거북이 모양의 대형 실내 아쿠아리움 <strong>'씨 쉘(The Sea Shell)'</strong>에서 더위를 피하며 관람합니다. 입장 직후 인어공주 쇼 및 피딩 공연 시간을 확인하세요. (사파리→빈원더스 이동 시 무료 순환 셔틀 <code>V2.1 / V3.1 / V4.1</code> 이용)</div>
+      <div class="time-title">11:00 ~ 12:40 | 빈펄 사파리 (핵심 위주 가볍게)</div>
+      <div class="time-desc">에어컨이 나오는 <strong>사파리 버스(맹수 구역 투어)</strong>와 기린 먹이주기 등 핵심 포인트만 1시간 30분~2시간 내외로 가볍게 관람합니다.</div>
     </div>
     <div class="time-block">
-      <div class="time-title">14:30 ~ 17:30 | 빈원더스 어트랙션 &amp; 실내 휴식</div>
+      <div class="time-title">13:00 ~ 15:00 | 빈원더스 이동 &amp; 아쿠아리움(씨 쉘)</div>
+      <div class="time-desc">무료 순환 셔틀(<code>V2.1 / V3.1 / V4.1</code>)로 빈원더스 이동 후, 가장 더운 한낮에는 대형 실내 아쿠아리움 <strong>'씨 쉘(The Sea Shell)'</strong>에서 더위를 피하며 관람합니다. 입장 직후 인어공주 쇼 및 피딩 공연 시간을 확인하세요.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">15:00 ~ 17:45 | 빈원더스 어트랙션 &amp; 실내 휴식</div>
       <div class="time-desc">도윤이 키(121cm)에 맞는 놀이기구와 퍼레이드를 즐깁니다. (워터파크는 내일 남부 혼똔섬 일정에 있으므로 생략 가능)</div>
     </div>
     <div class="time-block">
@@ -585,12 +610,35 @@
   </div>
 
   <div class="shuttle-box">
-    <h4>🚌 빈원더스 ↔ 그랜드 월드 무료 순환 셔틀 &amp; 초록색 버기카 이동 안내</h4>
+    <h4>🚌 숙소 → 북부 빈버스 19번 시간표 &amp; 단지 내 무료 셔틀·버기카 안내</h4>
+    <p style="font-size:0.84rem; color:#065f46; margin-bottom:6px;">• <strong>빈버스 19번 (솔 바이 멜리아 정문 큰길 앞 탑승):</strong> 약 105분 간격 하루 10회 운행 · 탑승 시 승무원에게 <strong>당일 사파리/빈원더스 QR 티켓 제시 시 성인·아동 모두 무료</strong> (버스가 오면 손을 흔들어 정차 신호 필수!)</p>
+    <table class="bus-table">
+      <thead>
+        <tr>
+          <th>회차</th>
+          <th>인터컨티넨탈 출발</th>
+          <th>솔 바이 멜리아 도착(예상)</th>
+          <th>그랜드 월드 T2 도착(예상)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1회</td><td>07:50</td><td>약 07:58</td><td>약 08:50</td></tr>
+        <tr class="highlight-row"><td>2회 (추천)</td><td>09:35</td><td>약 09:43</td><td>약 10:35</td></tr>
+        <tr><td>3회</td><td>11:20</td><td>약 11:28</td><td>약 12:20</td></tr>
+        <tr><td>4회</td><td>13:05</td><td>약 13:13</td><td>약 14:05</td></tr>
+        <tr><td>5회</td><td>14:50</td><td>약 14:58</td><td>약 15:50</td></tr>
+        <tr><td>6회</td><td>16:35</td><td>약 16:43</td><td>약 17:35</td></tr>
+        <tr><td>7회</td><td>18:20</td><td>약 18:28</td><td>약 19:20</td></tr>
+        <tr><td>8~10회</td><td>20:05 / 21:50 / 23:30</td><td>약 20:13 / 21:58 / 23:38</td><td>약 21:05 / 22:50 / 00:30</td></tr>
+      </tbody>
+    </table>
     <ul>
-      <li><strong>빈원더스 → 그랜드 월드 이동편 (무료):</strong> 빈원더스 정문 밖 버스/셔틀 승강장에서 차량 전면에 <strong><code>V2.2</code>, <code>V3.2</code>, <code>V4.2</code></strong> 번호판이 붙은 빈버스 무료 순환 셔틀(15:30~20:00 운행, 약 30분 간격)을 타시면 그랜드 월드 <strong>T2·T1 정류장</strong>까지 5분 내외로 무료 이동합니다. <em>(탑승 시 당일 빈원더스 QR 티켓 제시)</em></li>
-      <li><strong>그랜드 월드 내부 초록색 버기카 정류장 위치:</strong> 베네치아 운하 보행자 골목이 아닌 <strong>바깥쪽 왕복 큰길(차도변)</strong>에 정류장이 있습니다. <strong>테디베어박물관(도넛 모양 흰색 건물)</strong> 정문 광장 기준 바깥쪽 메인 도로변(<strong>T2 정류장</strong> 또는 반대편 <strong>T1 주차장 정류장</strong>)의 초록색 표지판에서 탑승하세요.</li>
-      <li><strong>무료 버기카 구분 팁:</strong> 차체 옆면에 <strong><code>Vinpearl / Grand World</code> 로고</strong>가 붙은 초록색 전동 버기카만 무료이며, 일반 사설 유료 전동카트와 헷갈리지 않게 로고를 확인하고 탑승하세요.</li>
-      <li><strong>야간 복귀 팁:</strong> 밤 9시 30분 분수쇼 이후 중부 숙소(솔 바이 멜리아)로 돌아올 때는 19번 버스 배차 간격이 약 100분으로 길기 때문에, <strong>T2 정류장 앞에서 그랩(Grab)을 호출</strong>해 바로 복귀하시는 것이 가장 편합니다.</li>
+      <li><strong>단지 내 무료 순환 셔틀 (그랜드 월드 ↔ 빈원더스 ↔ 사파리):</strong>
+        <br>- <strong><code>V2.1 / V3.1 / V4.1</code> (08:30~16:00):</strong> 그랜드 월드(T2) ↔ 빈원더스 ↔ <strong>빈펄 사파리</strong> 연결 (약 30분 간격, 무료)
+        <br>- <strong><code>V2.2 / V3.2 / V4.2</code> (15:30~20:00):</strong> 빈원더스 정문 앞 ↔ 그랜드 월드(T2·T1) 연결 (약 30분 간격, 무료)
+      </li>
+      <li><strong>그랜드 월드 초록색 버기카 정류장 위치:</strong> 베네치아 운하 골목이 아닌 <strong>바깥쪽 왕복 차도변</strong>에 정류장이 있습니다. <strong>테디베어박물관(도넛 모양 흰색 건물)</strong> 정문 광장 기준 바깥쪽 메인 도로변(<strong>T2 정류장</strong> 또는 반대편 <strong>T1 주차장 정류장</strong>)의 초록색 표지판에서 탑승하세요. <em>(차체 옆면 <code>Vinpearl / Grand World</code> 로고 확인 · 사설 유료 카트 주의)</em></li>
+      <li><strong>야간 복귀 팁:</strong> 밤 9시 30분 분수쇼 이후 중부 숙소(솔 바이 멜리아)로 돌아올 때는 19번 버스 배차 간격이 약 105분으로 길기 때문에, <strong>T2 정류장 앞에서 그랩(Grab)을 호출</strong>해 바로 복귀하시는 것이 가장 편합니다.</li>
     </ul>
   </div>
 
@@ -625,7 +673,7 @@
   </div>
 
   <div class="tip-box">
-    💡 <strong>현장 팁:</strong> 빈원더스 입장 직후 정문 안내소에서 <strong>한국어 지류 지도</strong>를 챙기시면 식당과 실내 키즈카페 위치를 바로 찾기 편합니다. (중부 숙소→북부 이동 시 빈버스 17·19번은 2026년 유료화 및 그랜드월드 환승이 필요하므로 아침 출발은 그랩을 권장합니다.)
+    💡 <strong>현장 팁:</strong> 빈원더스 입장 직후 정문 안내소에서 <strong>한국어 지류 지도</strong>를 챙기시면 식당과 실내 키즈카페 위치를 바로 찾기 편합니다. 19번 버스는 예정 시각보다 5~10분 미리 정류장에 나가 대기해 주세요.
   </div>
 </section>
 
@@ -814,7 +862,7 @@
     <a class="link-btn" href="https://maps.google.com/?q=T2+Bus+Stop+Grand+World+Phu+Quoc" target="_blank" rel="noopener">
       <div>
         📍 구글 지도: 그랜드 월드 T2 정류장 &amp; 테디베어박물관 주변
-        <span class="sub">2일차 무료 순환 셔틀·초록색 버기카 승하차 지점 확인</span>
+        <span class="sub">2일차 19번 버스 하차 및 무료 순환 셔틀·초록색 버기카 승하차 지점</span>
       </div>
       <span class="arrow">지도 ↗</span>
     </a>
