@@ -586,15 +586,14 @@
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
     </li>
-    <li data-id="passport-check" data-default-label="미완료">
+    <li class="confirmed">
       <div class="check-left">
-        <input type="checkbox" onchange="onCheckToggle(this)">
+        <input type="checkbox" checked disabled>
         <div>
-          <strong class="item-title">여권 3인 실물 및 유효기간(6개월 이상) + 100달러 신권 확인</strong> <span class="status-pending badge">미완료</span><br>
-          <span style="font-size:0.85rem; color:#475569;">여권 3인 실물 지참 및 100달러 지폐 구김·낙서 여부 점검.</span>
+          <strong class="item-title">여권 3인 실물 확인 완료 + 100달러 신권 3장($300) 준비 완료</strong> <span class="status-done">확정 완료</span><br>
+          <span style="font-size:0.85rem; color:#475569;">여권 3인 실물 및 유효기간(6개월 이상) 점검 완료 · 100달러 신권 3장 챙김 (공항/141 환전소에서 필요 시 분할 환전).</span>
         </div>
       </div>
-      <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
     </li>
     <li data-id="packing-kids" data-default-label="미완료">
       <div class="check-left">
