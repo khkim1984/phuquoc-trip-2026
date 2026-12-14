@@ -288,6 +288,45 @@
     background: #fef9c3;
     font-weight: 700;
   }
+  .buggy-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 10px;
+    padding: 13px 15px;
+    margin-top: 12px;
+    font-size: 0.89rem;
+  }
+  .buggy-box h4 {
+    color: #b45309;
+    font-size: 0.94rem;
+    margin-bottom: 6px;
+  }
+  .buggy-box ul {
+    padding-left: 18px;
+    margin-top: 4px;
+  }
+  .buggy-box li { margin-bottom: 5px; }
+  .show-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.81rem;
+    margin: 8px 0;
+    background: #ffffff;
+  }
+  .show-table th, .show-table td {
+    border: 1px solid #fecdd3;
+    padding: 7px 6px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .show-table th {
+    background: #ffe4e6;
+    color: #9f1239;
+    font-weight: 700;
+  }
+  .show-table tr.highlight-row {
+    background: #fef9c3;
+  }
   .ride-box {
     background: var(--purple-light);
     border: 1px solid #ddd6fe;
@@ -393,10 +432,10 @@
 
 <header>
   <h1>🌴 푸꾸옥 3박 5일 가족 여행 수첩</h1>
-  <p>솔 바이 멜리아 푸꾸옥 에어텔 | 김경호 · 전미진 · 김도윤 (성인 2, 소아 1)</p>
+  <p>솔 바이 멜리아 푸꾸옥 에어텔 | 성인 2 · 소아 1 (3인)</p>
   <div class="badge-row">
     <span class="badge-offline">📅 2026.12.16(수) ~ 12.20(일)</span>
-    <span class="badge-offline">✈️ 오프라인 열람 지원 (최종 완성본)</span>
+    <span class="badge-offline">✈️ 오프라인 열람 지원 · 12/14 업데이트</span>
   </div>
 </header>
 
@@ -406,7 +445,7 @@
     <div class="info-card">
       <div class="info-card-header">
         <span>✈️ 이스타항공 (Eastar Jet)</span>
-        <span class="code-pill">예약번호: M7HMJZ</span>
+        <span class="code-pill">예약번호: 앱에서 확인</span>
       </div>
       <div class="flight-row">
         <span><strong>가는편 (ZE581)</strong></span>
@@ -417,14 +456,14 @@
         <span>12/19(토) 22:20 푸꾸옥(PQC) → 12/20(일) 05:30 인천(ICN)</span>
       </div>
       <div style="font-size:0.82rem; color:var(--muted); margin-top:6px;">
-        • 탑승객: KIM KYEONGHO / JUN MIJIN / KIM DOYOON (1인 위탁 15kg × 3명 = <strong>총 45kg 합산</strong> + 기내 10kg)
+        • 탑승객: 성인 2 · 소아 1 (1인 위탁 15kg × 3명 = <strong>총 45kg 합산</strong> + 기내 10kg)
       </div>
     </div>
 
     <div class="info-card">
       <div class="info-card-header">
         <span>🏨 솔 바이 멜리아 푸꾸옥 (SOL by Meliá)</span>
-        <span class="code-pill"># SOL 527274</span>
+        <span class="code-pill">예약번호: 바우처 확인</span>
       </div>
       <div style="font-size:0.88rem; margin-bottom:4px;">
         • <strong>투숙 기간:</strong> 2026/12/16(수) ~ 12/19(토) (3박) · 스탠다드 오션뷰 룸<br>
@@ -436,7 +475,7 @@
 
     <div class="info-card" style="background:#f0fdf4; border-color:#bbf7d0;">
       <div class="info-card-header">
-        <span>🧥 인천공항 외투 보관 확정 (짐제로 · 전미진님 예약)</span>
+        <span>🧥 인천공항 외투 보관 확정 (짐제로 예약)</span>
         <span class="code-pill" style="background:#dcfce7; color:#166534;">요금 18,000원</span>
       </div>
       <div style="font-size:0.88rem; color:#1e293b;">
@@ -450,7 +489,7 @@
   <div class="baggage-box">
     <h4>🧳 32인치 + 24인치 캐리어 &amp; 면세 양주(조니워커 블루 1L + 듀어스 500ml) 팁</h4>
     <ul>
-      <li><strong>무게 및 크기 배분:</strong> 같은 예약번호(<code>M7HMJZ</code>)로 3명 총 <strong>45kg 합산</strong> 적용됩니다. 32인치 캐리어(삼변 합 203cm 이하 통과)에 약 23~26kg, 24인치 캐리어에 약 15~18kg 정도로 나누어 담으세요. <em>(개당 최대 32kg 초과 금지)</em></li>
+      <li><strong>무게 및 크기 배분:</strong> 같은 항공 예약으로 3명 총 <strong>45kg 합산</strong> 적용됩니다. 32인치 캐리어(삼변 합 203cm 이하 통과)에 약 23~26kg, 24인치 캐리어에 약 15~18kg 정도로 나누어 담으세요. <em>(개당 최대 32kg 초과 금지)</em></li>
       <li><strong>한국 인터넷 면세 양주 이동 순서 (중요):</strong>
         <br>- <strong>출국 시(12/16):</strong> 인천공항 출국장 면세점 인도장에서 수령 후 <strong>면세 봉투(STEB) 밀봉 상태 그대로 손에 들고</strong> 비행기 탑승 → 푸꾸옥 공항 입국심사 및 세관 통과까지 들고 이동하세요. <em>(베트남 입국 면세 한도: 성인 1인 1.5L 이하 · 부부 1병씩 소지 시 완벽 통과)</em>
         <br>- <strong>귀국 시(12/19):</strong> 푸꾸옥 출국 보안검색대에서는 기내 반입이 100% 금지됩니다. 반드시 <strong>위탁 캐리어 중앙에 옷·비치타월로 단단히 감싸서</strong> 부치세요.
@@ -534,8 +573,8 @@
       <div class="check-left">
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
-          <strong class="item-title">3일차 남부 투어 결제 (혼똔섬 케이블카 + 런치 뷔페)</strong> <span class="status-pending badge">장바구니</span><br>
-          <span style="font-size:0.85rem; color:#475569;"><strong>2일차 밤(12/17)</strong> 컨디션 확인 후 패밀리 프로모션(성인 2, 아동 1) 결제.</span>
+          <strong class="item-title">3일차 남부 투어 결제 (혼똔섬 케이블카 + 아쿠아토피아 + 야간 공연)</strong> <span class="status-pending badge">장바구니</span><br>
+          <span style="font-size:0.85rem; color:#475569;"><strong>2일차 밤(12/17)</strong> 컨디션 확인 후 패밀리 프로모션(성인 2, 아동 1) 결제. 심포니·키스 오브 더 씨까지 묶은 콤보가 있으면 함께 비교.</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
@@ -545,7 +584,7 @@
         <input type="checkbox" onchange="onCheckToggle(this)">
         <div>
           <strong class="item-title">여권 3인 실물 및 유효기간(6개월 이상) + 100달러 신권 확인</strong> <span class="status-pending badge">미완료</span><br>
-          <span style="font-size:0.85rem; color:#475569;">김경호·전미진·김도윤 여권 실물 지참 및 100달러 지폐 구김·낙서 여부 점검.</span>
+          <span style="font-size:0.85rem; color:#475569;">여권 3인 실물 지참 및 100달러 지폐 구김·낙서 여부 점검.</span>
         </div>
       </div>
       <button type="button" class="btn-confirm disabled" onclick="confirmItem(this)" disabled>확정</button>
@@ -589,7 +628,7 @@
     호텔 바우처상 공항 픽업 서비스가 미포함(<code>Pick up service: -</code>)이며, 리조트 무료 셔틀은 보통 20:00까지만 운행됩니다. 따라서 <strong>그랩(Grab) 택시 이용</strong>이 가장 빠르고 편합니다.<br>
     1. 공항 입국장 밖으로 나와 횡단보도를 건넌 뒤 <strong>그랩(Grab) 앱</strong>을 켭니다. (필요 시 공항 환전소에서 100달러만 우선 환전)<br>
     2. 32인치·24인치 캐리어 적재를 위해 <strong><code>GrabCar 7-seater</code>(7인승 SUV)</strong>를 선택하고 목적지에 <strong><code>SOL by Melia Phu Quoc</code></strong>을 입력해 호출합니다.<br>
-    3. 프론트 체크인 시 <strong>성인 2명·도윤이 여권</strong>과 예약번호(<code>SOL 527274</code>)를 제시하고, 12/19(토) 20:00 공항 드롭 셔틀 탑승 위치도 함께 확인해 두세요.
+    3. 프론트 체크인 시 <strong>성인 2명·아이 여권</strong>과 숙소 바우처를 제시하고, 12/19(토) 20:00 공항 드롭 셔틀 탑승 위치도 함께 확인해 두세요.
   </div>
 </section>
 
@@ -615,14 +654,22 @@
       <div class="time-desc">도윤이 키(121cm)에 맞는 놀이기구와 퍼레이드를 즐깁니다. (워터파크는 내일 남부 혼똔섬 일정에 있으므로 생략 가능)</div>
     </div>
     <div class="time-block">
-      <div class="time-title">18:00 ~ 20:30 | 그랜드 월드 이동 (저녁 식사 &amp; 야경)</div>
-      <div class="time-desc">빈원더스 정문 앞 셔틀 정류장에서 <strong>단지 내 무료 순환 셔틀(<code>V2.2 / V3.2 / V4.2</code>)</strong>을 타고 그랜드 월드(T2·T1 정류장)로 이동해 저녁 식사 및 베네치아 운하 야경을 산책합니다. 밤 9시 30분 분수쇼는 도윤이 컨디션에 따라 결정 후 그랩으로 숙소 복귀하세요.</div>
+      <div class="time-title">18:00 ~ 21:00 | 그랜드 월드 이동 (저녁 식사 &amp; 베네치아 운하 야경)</div>
+      <div class="time-desc">빈원더스 정문 앞 셔틀 정류장에서 <strong>단지 내 무료 순환 셔틀(<code>V2.2 / V3.2 / V4.2</code>)</strong>을 타고 그랜드 월드(T2·T1 정류장)로 이동해 저녁 식사 및 운하 야경을 산책합니다. 이때 <strong>무료 순환 버기카(15분 간격)</strong>로 시계탑 쪽에 미리 나가 두면 분수쇼 자리 잡기가 편합니다. <em>(20:15~21:00 '정수의 베트남'은 유료 무대 공연 · 21:00 소원등 날리기)</em></div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">21:30 ~ 22:00 | 북부 분수쇼 (시계탑 · 사랑의 호수)</div>
+      <div class="time-desc"><strong>밤 9시 30분(21:30)</strong> 시작하는 무료 분수쇼입니다. 시계탑 호수 광장에서 25~30분간 진행되고, 무료 버기카로 입구에서 5분 거리라 <strong>21:10~21:15에 T1에서 타면</strong> 여유 있게 도착합니다. 끝나면 22:45 레이저쇼가 이어지고, 숙소 복귀는 19번 막차(그랜드 월드 22:00 출발)를 놓치면 <strong>그랩(약 40~50분)</strong>이 확실합니다.</div>
     </div>
   </div>
 
+  <div class="warn-box">
+    ⚠️ <strong>북부 분수쇼 운영 확인 필요:</strong> 그랜드월드 분수쇼(베니스의 색채 · Colors of Venice)는 <strong>2026년 8월 20일부터 업그레이드 공사로 중단</strong>됐고, 2026년 12월 초 기준 재개 일정이 공지되지 않았습니다. 그랜드월드 측은 중단 기간 대신 <strong>칼니발젤라(퍼레이드)·테디 캔디 쇼·강 위의 멜로디</strong>를 운영하고, <strong>2026년 12월에는 21:30~22:00 정문~시계탑 구간 산타·크리스마스 퍼레이드</strong>가 열린다고 안내합니다. 12/17에는 공연 재개 여부를 당일 그랜드월드 안내소나 빈원더스 앱에서 먼저 확인하세요.
+  </div>
+
   <div class="shuttle-box">
-    <h4>🚌 숙소 → 북부 빈버스 19번 시간표 &amp; 단지 내 무료 셔틀·버기카 안내</h4>
-    <p style="font-size:0.84rem; color:#065f46; margin-bottom:6px;">• <strong>빈버스 19번 (솔 바이 멜리아 정문 큰길 앞 탑승):</strong> 약 105분 간격 하루 10회 운행 · 탑승 시 승무원에게 <strong>당일 사파리/빈원더스 QR 티켓 제시 시 성인·아동 모두 무료</strong> (버스가 오면 손을 흔들어 정차 신호 필수!)</p>
+    <h4>🚌 숙소 → 북부 빈버스 19번 시간표 &amp; 단지 내 무료 셔틀</h4>
+    <p style="font-size:0.84rem; color:#065f46; margin-bottom:6px;">• <strong>빈버스 19번 (솔 바이 멜리아 정문 큰길 앞 탑승):</strong> 인터컨티넨탈 출발 <strong>07:50~23:30</strong> · 그랜드 월드 출발 <strong>06:15~22:00</strong> · <strong>약 95~105분 간격(하루 10회)</strong>. <strong>2026년 1월부터 유료</strong>(구간 20,000동 / 전 구간 50,000동)이나, <strong>빈원더스·사파리·그랜드월드 티켓 QR</strong>을 보여주면 무료 탑승권이 나옵니다. 버스가 오면 손을 흔들어 정차 신호 필수!</p>
     <table class="bus-table">
       <thead>
         <tr>
@@ -644,12 +691,40 @@
       </tbody>
     </table>
     <ul>
-      <li><strong>단지 내 무료 순환 셔틀 (그랜드 월드 ↔ 빈원더스 ↔ 사파리):</strong>
-        <br>- <strong><code>V2.1 / V3.1 / V4.1</code> (08:30~16:00):</strong> 그랜드 월드(T2) ↔ 빈원더스 ↔ <strong>빈펄 사파리</strong> 연결 (약 30분 간격, 무료)
-        <br>- <strong><code>V2.2 / V3.2 / V4.2</code> (15:30~20:00):</strong> 빈원더스 정문 앞 ↔ 그랜드 월드(T2·T1) 연결 (약 30분 간격, 무료)
+      <li><strong>단지 내 순환 셔틀 V노선 (그랜드 월드 · 빈원더스 · 사파리 · 빈펄 리조트):</strong> <strong>누구나 무료</strong>(티켓·QR 불필요) · 대부분 <strong>약 30분 간격, 08:00~20:30</strong> 운행
+        <br>- <strong><code>V1</code> (08:00~19:15):</strong> 윈덤가든 ↔ 빈홀리데이즈 피에스타 ↔ <strong>그랜드 월드 T2</strong> ↔ 시티파크 ↔ 윈덤그랜드 ↔ 래디슨블루 ↔ <strong>사파리</strong> ↔ <strong>빈원더스</strong>
+        <br>- <strong><code>V2.1 / V3.1 / V4.1 / V5.1</code> (08:30~17:00):</strong> 각 리조트(빈펄 리조트&amp;스파 · 쉐라톤 · 원더월드 · 멜리아 빈펄) → <strong>빈원더스</strong> → 그랜드 월드 → <strong>사파리</strong>
+        <br>- <strong><code>V2.2 / V3.2 / V4.2 / V5.2</code> (16:30~20:30):</strong> 각 리조트 ↔ 빈원더스 ↔ 그랜드 월드 (사파리 미경유)
+        <br>- <strong><code>V2.3 / V3.3 / V4.3 / V5.3</code> (20:30~23:59):</strong> 각 리조트 ↔ 그랜드 월드만 (야간)
       </li>
-      <li><strong>그랜드 월드 초록색 버기카 정류장 위치:</strong> 베네치아 운하 골목이 아닌 <strong>바깥쪽 왕복 차도변</strong>에 정류장이 있습니다. <strong>테디베어박물관(도넛 모양 흰색 건물)</strong> 정문 광장 기준 바깥쪽 메인 도로변(<strong>T2 정류장</strong> 또는 반대편 <strong>T1 주차장 정류장</strong>)의 초록색 표지판에서 탑승하세요. <em>(차체 옆면 <code>Vinpearl / Grand World</code> 로고 확인 · 사설 유료 카트 주의)</em></li>
-      <li><strong>야간 복귀 팁:</strong> 밤 9시 30분 분수쇼 이후 중부 숙소(솔 바이 멜리아)로 돌아올 때는 19번 버스 배차 간격이 약 105분으로 길기 때문에, <strong>T2 정류장 앞에서 그랩(Grab)을 호출</strong>해 바로 복귀하시는 것이 가장 편합니다.</li>
+      <li><strong>그랜드 월드 정류장 구분(중요):</strong> <strong>T2(12번 주차장)</strong>는 17·19·20번 시외 노선이 서는 곳이고, <strong>T1</strong>은 단지 내 V 셔틀과 무료 버기카가 서는 곳입니다. 시내·공항으로 나갈 때는 반드시 <strong>T2</strong>로 가세요.</li>
+      <li><strong>무료 순환 버기카:</strong> 그랜드 월드 안을 도는 무료 버기카가 따로 있습니다(16:00 이후 15분 간격) — 바로 아래 <strong>🛺 그랜드월드 무료 순환 버기카</strong> 참고.</li>
+      <li><strong>야간 복귀 팁:</strong> 19번 막차가 그랜드 월드 <strong>22:00 출발</strong>이라 21:30 분수쇼를 끝까지 보면 놓칩니다. 이때는 <strong>T2 정류장 앞에서 그랩을 호출</strong>(중부 숙소까지 약 40~50분)하는 것이 가장 편합니다.</li>
+    </ul>
+  </div>
+
+  <div class="buggy-box">
+    <h4>🛺 그랜드월드 무료 순환 버기카 — 15분 간격 · 영상 정리 + 정류장 지도</h4>
+    <p style="font-size:0.84rem; color:#92400e; margin-bottom:6px;">
+      그랜드월드 안에서만 도는 <strong>무료 순환 버기카</strong>입니다. 단지가 매우 넓어 걷기 힘든 구간을 한 바퀴 돌며, <strong>정류장 표지판이 있는 곳에서 누구나 무료</strong>로 탑니다. 길에서 보이는 버기 대부분은 <strong>흥정이 필요한 사설 유료 카트</strong>이니 구분해서 타세요. <em>(참고 영상: 주바니 트래블 · 2026-07 촬영 · 15분)</em>
+    </p>
+    <table class="show-table" style="border-color:#fde68a;">
+      <thead>
+        <tr><th style="width:24%;">구분</th><th>내용</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>운행 · 배차</td><td>07:30~16:00 <strong>30분 간격</strong> · <strong>16:00부터 15분 간격</strong> (저녁 분수쇼 시간대는 <strong>15분마다</strong>)</td></tr>
+        <tr><td>정류장</td><td>단지 내 <strong>9곳</strong> 순환 · 출발·도착 모두 <strong>T1 정류장(입구)</strong> · 양방향 운행</td></tr>
+        <tr><td>이동 시간</td><td>정류장 간 <strong>약 1분</strong>(짧은 구간 30초) · <strong>한 바퀴 약 10분</strong>(한산할 때 기준, 만차면 더 걸림)</td></tr>
+        <tr><td>탑승 방법</td><td>버스 표지판에서 대기 → 행선지를 말하지 않아도 정류장마다 정차 · 승객이 없어도 확인 후 출발</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>정류장 순서(영상 확인):</strong> ① 입구 <strong>T1</strong> → ② 레스토랑 거리 입구 → ③ 레스토랑 앞 → ④ <strong>Mallorca 골목 광장</strong> → ⑤ <strong>Sea Club</strong>(비치클럽, 바다 앞) → ⑥ <strong>Golden Sea Hotel</strong>(바로 앞 <strong>푸드코트</strong>) → ⑦ <strong>Wyndham Garden</strong> 앞(여기서 유턴) → ⑧ <strong>아리랑 레스토랑 · 시계탑 앞</strong> → ⑨ <strong>테디베어박물관</strong> 앞 → 다시 T1</li>
+      <li><strong>분수쇼 갈 때:</strong> ⑧ 시계탑 앞에서 내리면 분수쇼 광장이 바로 앞입니다. 영상에서는 <strong>21:15 탑승 → 5분 뒤 시계탑 도착 → 21:30 분수쇼</strong> 관람. 입구에서 걸어가면 20분 넘게 걸리는 거리입니다.</li>
+      <li><strong>야시장 · 해변:</strong> ③~④ 사이가 야시장 구역, ⑤가 바다 쪽 끝(비치클럽)이라 야시장·해변 갈 때도 이 버기를 이용하세요.</li>
+      <li><strong>지도로 보기:</strong> <a href="https://maps.google.com/?q=Grand+World+Phu+Quoc+T1+Bus+Stop" target="_blank" rel="noopener" style="color:#b45309; font-weight:700;">T1 정류장(출발·도착)</a> · <a href="https://maps.google.com/?q=Teddy+Bear+Museum+Grand+World+Phu+Quoc" target="_blank" rel="noopener" style="color:#b45309; font-weight:700;">테디베어박물관</a> · <a href="https://maps.google.com/?q=Love+Lake+Grand+World+Phu+Quoc" target="_blank" rel="noopener" style="color:#b45309; font-weight:700;">시계탑 · 사랑의 호수(분수쇼)</a> · <a href="https://maps.google.com/?q=Wyndham+Garden+Grand+World+Phu+Quoc" target="_blank" rel="noopener" style="color:#b45309; font-weight:700;">Wyndham Garden(유턴)</a></li>
+      <li><strong>영상 원본:</strong> <a href="https://youtu.be/p7ntBipvVQ0" target="_blank" rel="noopener" style="color:#b45309; font-weight:700;">그랜드월드 무료 버기카 완벽 가이드 (YouTube ↗)</a> — 제작자가 직접 만든 정류장 지도와 노선 전체 주행 영상이 들어 있습니다. 현장 사정으로 노선·시간이 바뀔 수 있으니 탑승 전에 표지판을 한 번 더 확인하세요.</li>
     </ul>
   </div>
 
@@ -689,7 +764,7 @@
 </section>
 
 <section>
-  <h2>🚡 4. 3일차 일정: 남부 투어 — 혼똔섬 &amp; 선셋 타운 (12/18 금)</h2>
+  <h2>🚡 4. 3일차 일정: 남부 투어 — 혼똔섬 · 선셋 타운 야간 공연 (12/18 금)</h2>
   <p style="font-size:0.88rem; color:#475569; margin-bottom:14px;">숙소에서 북부보다 가까운 <strong>남부 코스(그랩 약 20~25분 소요)</strong>로, 세계 최장 해상 케이블카와 아쿠아토피아 워터파크를 즐기는 날입니다.</p>
   
   <div class="timeline">
@@ -702,16 +777,32 @@
       <div class="time-desc">혼똔섬 도착 후 라커에 짐을 보관하고 도윤이 키(121cm)에 맞는 슬라이드, 키즈풀, 유수풀을 신나게 즐깁니다.</div>
     </div>
     <div class="time-block">
-      <div class="time-title">12:30 ~ 14:00 | 망고 레스토랑 런치 뷔페 (식사 및 휴식)</div>
-      <div class="time-desc">패밀리 프로모션 콤보에 포함된 <strong>망고 레스토랑(Mango Restaurant) 뷔페</strong>에서 물놀이 후 허기진 배를 채우고 에어컨 아래서 충분히 휴식합니다. (보통 11:30~14:30 운영)</div>
+      <div class="time-title">12:30 ~ 14:00 | 혼똔섬 점심 — 썬비어 (Sun KraftBeer)</div>
+      <div class="time-desc">혼똔섬 <strong>'테이스트 오브 베트남(Taste of Vietnam)'</strong> 구역의 <strong>썬 크래프트비어 가든(Sun KraftBeer Garden)</strong>에서 시원한 생맥주와 구이 요리로 점심을 먹습니다. 푸꾸옥 브루하우스에서 직접 빚은 맥주라 어른은 생맥주, 아이는 주스·구이 메뉴로 나누어 시키면 됩니다. <em>(케이블카 콤보에 <strong>망고 런치 뷔페</strong>가 포함된 상품이면 그쪽을 이용하고, 썬비어는 맥주 한 잔 들르는 코스로 바꿔도 좋습니다. 망고 뷔페 11:00~14:30 · 마지막 입장 13:30)</em></div>
     </div>
     <div class="time-block">
       <div class="time-title">14:00 ~ 16:00 | 오후 물놀이 &amp; 엑소티카 파크 전망대</div>
       <div class="time-desc">오후 물놀이를 이어가거나 샤워 후 옷을 갈아입고, 엑소티카 파크 전망 타워(이글 아이)를 탄 뒤 케이블카로 본섬(선셋 타운)으로 복귀합니다.</div>
     </div>
     <div class="time-block">
-      <div class="time-title">16:30 ~ 19:30 | 선셋 타운 산책, 키스 브릿지 &amp; 저녁 식사</div>
-      <div class="time-desc">지중해풍 건물들이 예쁜 <strong>선셋 타운(Sunset Town)</strong>과 해상 다리 <strong>키스 브릿지(Kiss Bridge)</strong>에서 일몰(보통 17:40~18:00경)을 감상하고, 아래 추천 식당에서 저녁 식사 후 숙소로 복귀합니다.</div>
+      <div class="time-title">16:30 ~ 19:30 | 선셋 타운 산책, 키스 브릿지 일몰 &amp; 이른 저녁</div>
+      <div class="time-desc">지중해풍 건물들이 예쁜 <strong>선셋 타운(Sunset Town)</strong>과 해상 다리 <strong>키스 브릿지(Kiss Bridge)</strong>에서 일몰(보통 17:40~18:00경)을 감상합니다. <strong>18:00부터</strong> 공연장 바로 앞 <strong>선 바바리아 가스트로펍</strong> 미니뷔페(18:00~21:00)나 주변 식당에서 저녁을 먹고, 19:30까지 <strong>심포니 오브 더 씨 자리</strong>를 잡습니다.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">19:45 ~ 20:15 | 심포니 오브 더 씨 (Symphony of the Sea)</div>
+      <div class="time-desc">선셋 타운 바다 위 특설무대. <strong>19:30 5개 언어 인트로 → 19:45 본공연 → 약 20:15 종료</strong>. 제트스키·플라이보드·물·불·레이저·불꽃이 어우러지고, 맞은편 <strong>선 바바리아 테라스</strong>에서는 자리에서 그대로 볼 수 있습니다.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">20:15 ~ 21:00 | 이동 · 대기 (키스 브릿지 야경, 야시장)</div>
+      <div class="time-desc">심포니가 끝나면 키스 브릿지 야경과 선셋타운 야시장을 둘러보며 <strong>키스 오브 더 씨</strong> 극장으로 이동합니다. 좋은 자리는 일찍 차니 20:40 전후로 입장하세요.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">21:00 ~ 21:35 | 키스 오브 더 씨 (Kiss of the Sea) — 21:20경 불꽃놀이가 메인</div>
+      <div class="time-desc"><strong>21:00 시작</strong>. 워터스크린·3D 매핑·불·레이저에 60명 국제 아티스트 공연이 이어지고, 마지막 <strong>21:20경 불꽃놀이</strong>가 이 쇼의 하이라이트입니다. 불꽃이 터질 때까지 자리를 지키세요.</div>
+    </div>
+    <div class="time-block">
+      <div class="time-title">21:35 ~ 22:20 | 숙소 복귀 (그랩)</div>
+      <div class="time-desc">19:00~22:00 선셋타운 아말피·포지타노·베니스 거리는 <strong>차량 통제 구역</strong>입니다. 공연이 끝나면 통제 구역 밖 승차 지점으로 걸어 나가 그랩을 호출하세요. 사람이 몰려 대기가 길어질 수 있습니다(숙소까지 약 20~25분).</div>
     </div>
   </div>
 
@@ -724,15 +815,36 @@
   </div>
 
   <div class="spot-box">
-    <h4>🦞 남부 선셋 타운 가족 추천 식당 (아내분 리서치 반영)</h4>
+    <h4>🎭 선셋타운 야간 공연 시간표 (2026년 12월 기준)</h4>
+    <table class="show-table">
+      <thead>
+        <tr><th style="width:30%;">시간</th><th>공연 · 장소</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>17:00 (약 15분)</td><td><strong>Awaken Sea</strong> — 키스 브릿지 앞 해상. 제트스키·플라이보드 (짧게 무료로 볼 수 있는 구간)</td></tr>
+        <tr><td>19:30 인트로<br><strong>19:45 ~ 20:15 본공연</strong></td><td><strong>심포니 오브 더 씨 (Symphony of the Sea)</strong> — 선셋타운 바다 특설무대. 제트스키·플라이보드·물·불·레이저·불꽃</td></tr>
+        <tr class="highlight-row"><td><strong>21:00 시작<br>21:20경 불꽃놀이</strong></td><td><strong>키스 오브 더 씨 (Kiss of the Sea)</strong> — 키스 브릿지 옆 야외극장. 워터스크린·3D 매핑·불·레이저 + 60명 국제 아티스트. <strong>마지막 불꽃놀이가 메인</strong></td></tr>
+      </tbody>
+    </table>
     <ul>
-      <li><strong>마이 흐엉 레스토랑 (Mai Hương Restaurant 선셋타운점):</strong> 실내 에어컨이 시원하고 매장·화장실이 매우 청결한 가성비 씨푸드 레스토랑입니다. 직원분이 <strong>새우 껍질을 직접 까주어</strong> 도윤이와 먹기 편하며, 흰밥·다진 고기 계란부침·볶음밥·가리비 치즈구이 등 아이 맞춤형 메뉴가 훌륭합니다. <em>(※ 그랩/버기 기사가 다른 곳을 권해도 무시하고 그대로 방문하세요.)</em></li>
+      <li><strong>티켓:</strong> 두 공연 모두 유료입니다. (키스 오브 더 씨 1인 약 100만 동 · 1m 미만 무료 · 두 공연 콤보 할인 있음) <strong>선 바바리아 디너쇼 패키지</strong>(18:00~21:00 미니뷔페 + 심포니 관람석)나 <strong>나이트 파라다이스 콤보</strong>(디너 + 심포니 + 키스)로 묶으면 자리 걱정이 없습니다.</li>
+      <li><strong>불꽃 시각:</strong> 예매처에 따라 키스 오브 더 씨 불꽃놀이를 <strong>21:30</strong>으로 적은 곳도 있습니다. 21:20~21:30 사이에 터지니 공연장을 일찍 나가지 마세요.</li>
+      <li><strong>화요일:</strong> 공연은 그대로 하지만 아티스트 라이브만 리허설로 쉽니다. (12/18은 금요일이라 해당 없음)</li>
+      <li><strong>우천·강풍:</strong> 물·불꽃 공연이 먼저 취소됩니다. 당일 오후 날씨를 보고 결제하세요.</li>
     </ul>
   </div>
 
   <div class="tip-box">
+    💡 <strong>선셋타운 저녁 &amp; 공연 동선 (12/18):</strong><br>
+    • <strong>18:00~19:30 저녁:</strong> 공연장과 가장 가까운 <strong>선 바바리아 가스트로펍</strong>(선셋타운 해변 붉은 돔 · 베니스 거리)에서 18:00~21:00 미니뷔페. 디너쇼 패키지면 심포니 오브 더 씨 관람석이 함께 잡힙니다. 일반 방문이면 <strong>18:00 이전</strong>에 들어가야 바다 쪽 자리를 잡기 쉽습니다.<br>
+    • <strong>19:45 심포니 → 21:00 키스</strong> 사이 20:15~21:00에는 키스 브릿지 야경과 야시장을 둘러보면 됩니다.<br>
+    • <strong>티켓을 한 번에:</strong> 왕복 케이블카 + 아쿠아토피아 + 망고 런치 + 선바바리아 디너 + 심포니 + 키스 오브 더 씨를 묶은 <strong>'혼똔섬 올인원 2일 패스'</strong> 상품도 있으니(마이리얼트립), 따로 사는 값과 비교해 보세요.<br>
+    • <strong>복귀:</strong> 공연 직후(21:45경)는 선셋타운 안에서 그랩이 잘 안 잡힙니다. 통제 구역 밖 승차 지점까지 걸어 나가 호출하세요.
+  </div>
+
+  <div class="tip-box">
     💡 <strong>남부 투어 준비 팁:</strong><br>
-    • <strong>케이블카 운행 시간 점검:</strong> 혼똔섬 케이블카는 중간 점심시간(보통 11:30~13:30 사이 약 1~2시간)에 운행을 잠시 중단할 수 있으므로, <strong>오전 10시 전후</strong>에 탑승해 섬으로 들어가시는 것이 가장 좋습니다.<br>
+    • <strong>케이블카 운행 시간 점검:</strong> 혼똔섬 왕복 케이블카는 <strong>09:00~11:30 · 13:30~17:00</strong> 운행이 기본이고 <strong>낮 11:30~13:30은 운휴</strong>입니다(2026-12 예매처 안내 기준). <strong>오전 10시 전후</strong>에 탑승해 섬으로 들어가고, 돌아올 때는 13:30 이후나 16:30 전후를 노리세요.<br>
     • <strong>준비물:</strong> 래시가드, 아쿠아슈즈(바닥이 뜨거우므로 필수), 스마트폰 방수팩, 여벌 옷, 수건(리조트 비치타월 대여 또는 지참).
   </div>
 </section>
@@ -755,8 +867,11 @@
       <div class="time-desc">그랩(약 15~20분)으로 중부 <strong>킹콩마트(King Kong Mart)</strong>에 이동해 망고 젤리, 캐슈넛, 후추, 커피 등을 쇼핑합니다. <em>(앞 <code>141 환전소</code> 이용 가능 / 남은 베트남 동 현금 + 카드 복합 결제로 잔돈 0원 털기 추천!)</em></div>
     </div>
     <div class="time-block">
-      <div class="time-title">16:30 ~ 17:30 | 야시장 &amp; 로컬 식당 이른 저녁 식사</div>
-      <div class="time-desc">즈엉동 야시장 또는 소나시 야시장 인근의 검증된 현지 맛집(아래 참고)에서 가족 모두 편하게 먹을 수 있는 저녁 식사를 합니다.</div>
+      <div class="time-title">16:30 ~ 17:30 | 이른 저녁 — A안 즈엉동 반쎄오꾸오이3 / B안 소나시 미스타 씨푸드</div>
+      <div class="time-desc">
+        <strong>A안 (즈엉동):</strong> 킹콩마트에서 차 5분, <strong>반쎄오꾸오이3 (Bánh xèo Cuội 3)</strong>에서 반쎄오·분짜로 든든하게 → 즈엉동 쪽 스파와 동선이 맞습니다.<br>
+        <strong>B안 (소나시):</strong> 공항 방향으로 내려와 <strong>소나시 야시장 입구의 미스타 씨푸드 (Mr. Seafood)</strong>에서 해산물 → 소나시 쪽 스파·공항과 가까워 마무리가 편합니다. (킹콩마트 → 소나시 차 약 15분)
+      </div>
     </div>
     <div class="time-block">
       <div class="time-title">17:30 ~ 19:00 | 출국 전 마무리 마사지 (90분 · 도윤이는 휴식)</div>
@@ -773,11 +888,11 @@
   </div>
 
   <div class="spot-box">
-    <h4>🍜 4일차 즈엉동 &amp; 소나시 야시장 현지 식당 + 출국 전 스파 리스트</h4>
+    <h4>🍜 4일차 저녁 두 가지 안 + 출국 전 스파</h4>
     <ul>
-      <li><strong>[즈엉동] 분 꿔이 끼엔-써이:</strong> 푸꾸옥 향토 수제 어묵·오징어 쌀국수 전문점. 국물이 담백해 도윤이도 잘 먹으며 1그릇 약 3,000원대 가성비 맛집입니다.</li>
-      <li><strong>[즈엉동] 신 짜오 시푸드 / 반쎄오꾸오이3:</strong> 신 짜오는 정찰제·깔끔한 위생의 해산물 레스토랑(마늘버터 새우·게살볶음밥 인기), 반쎄오꾸오이3는 자극적이지 않은 분짜·반쎄오 맛집입니다.</li>
-      <li><strong>[소나시] 미스타 씨푸드 (Mr. Seafood):</strong> 야시장 입구 근처의 <strong>실내 에어컨 완비</strong> 식당. 메인 주문 시 계란볶음밥·공심채·김치·망고가 서비스로 나오며 오징어튀김·떡볶이 등 아이 메뉴가 풍부합니다.</li>
+      <li><strong>A안 · [즈엉동] 반쎄오꾸오이3 (Bánh xèo Cuội 3):</strong> 킹콩마트에서 차 5분(짐 맡기고 이동하기 편함). 새우·고기·해산물 반쎄오와 분짜·공심채가 깔끔한 실내에서 나오고 에어컨이 있어 아이와 먹기 편합니다. <em>(10:00~21:30 · 반쎄오 약 16만 동 ≒ 8,500원 · 한국어 메뉴판 있음)</em> → <strong>즈엉동 델루나스파</strong>와 같은 동선</li>
+      <li><strong>B안 · [소나시] 미스타 씨푸드 (Mr. Seafood):</strong> 소나시 야시장 입구 왼쪽, <strong>공항 방향이라 마지막 코스로 최적</strong>. 수조에서 새우·오징어·랍스터를 골라 무게로 주문하고 소스를 고릅니다. 메인 주문 시 계란볶음밥·공심채·김치·망고 서비스, 오징어튀김·떡볶이 같은 아이 메뉴도 있습니다. <em>(10:30~23:30 · 1·2층 + 야외석 · 18~19시 피크)</em> → <strong>소나시 델루나스파</strong>와 같은 동선</li>
+      <li><strong>[가볍게 한 그릇] 분 꿔이 끼엔-써이:</strong> 즈엉동 향토 수제 어묵·오징어 쌀국수. 국물이 담백해 도윤이도 잘 먹고 1그릇 3,000원대입니다.</li>
       <li><strong>[출국 전 스파] 델루나스파 (즈엉동점 / 소나시점):</strong> 한국인 사장님 상주, 짐 보관·깔끔한 샤워실·프라이빗 룸 완비. (카카오톡 사전 예약 필수 / 공항 드랍 조건 확인 가능)</li>
     </ul>
   </div>
@@ -790,7 +905,52 @@
 </section>
 
 <section>
-  <h2>💳 6. 투어 입장권 구매처 비교 (성인 2 + 소아 1 기준)</h2>
+  <h2>🚌 6. 빈버스(VinBus) 노선·시간표·요금 총정리</h2>
+  <p style="font-size:0.86rem; color:#475569; margin-bottom:10px;">
+    공항·시내·그랜드월드를 잇는 공개 노선은 <strong>17·19·20번</strong> 세 개입니다. <strong>2026년 1월 1일부터 유료</strong>로 바뀌어 <strong>구간 내 이동 20,000동(약 1,100원) · 전 구간 50,000동(약 2,700원)</strong>이고, <strong>빈원더스·빈펄사파리·그랜드월드 티켓 QR</strong> 또는 빈펄 계열 숙소 투숙 QR을 보여주면 <strong>무료</strong> 탑승권이 나옵니다(휠체어 이용자 무료). 단지 내부 순환 V 셔틀은 <strong>누구나 무료</strong>입니다.
+  </p>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th style="width:12%;">노선</th>
+        <th style="width:68%;">구간 · 운행 시간 / 배차</th>
+        <th style="width:20%;">요금</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>17번</strong></td>
+        <td><strong>푸꾸옥 공항 ↔ 롱비치(에덴·살린다) ↔ 킹콩마트 ↔ 즈엉동 야시장 ↔ 옹랑(모벤픽) ↔ 빈홀리데이 피에스타 ↔ 그랜드월드 T2</strong><br>사실상 24시간(04:00~03:10 전후) · 낮 <strong>10~15분</strong>, 심야 30~60분 · 공항↔그랜드월드 약 60~70분</td>
+        <td>구간 20,000동<br>전 구간 50,000동</td>
+      </tr>
+      <tr>
+        <td><strong>19번</strong></td>
+        <td><strong>인터컨티넨탈 ↔ 풀만 ↔ 노보텔 ↔ 무엉탄 ↔ 솔 바이 멜리아(Sol Beach) ↔ 공항 ↔ 킹콩마트 ↔ 즈엉동 야시장 ↔ 그랜드월드 T2</strong><br>06:15~23:00 · <strong>약 95~105분 간격</strong>(하루 10회) · 우리 숙소 구간 직행은 이 노선</td>
+        <td>동일</td>
+      </tr>
+      <tr>
+        <td><strong>20번</strong></td>
+        <td><strong>바이봉항(페리) ↔ 수이짠 ↔ 즈엉동 ↔ 그랜드월드 T2</strong><br>05:40~16:10 · 30~60분 간격(하루 12회) · 저녁 운행 없음</td>
+        <td>동일</td>
+      </tr>
+      <tr>
+        <td><strong>V1~V5</strong></td>
+        <td><strong>그랜드 월드 · 빈원더스 · 사파리 · 빈펄 계열 리조트 사이 순환(내부)</strong><br>08:00~20:30 · 대부분 30분 간격</td>
+        <td><strong>무료</strong></td>
+      </tr>
+    </tbody>
+  </table>
+  <ul style="font-size:0.89rem; margin-top:4px;">
+    <li><strong>공항 ↔ 시내만 쓸 때:</strong> 17번이 10~15분 간격이라 가장 편합니다. 단, <strong>21:00 이후 그랜드월드 출발편은 공항까지 가지 않고 에덴리조트가 종점</strong>이고, <strong>22:30 이후 공항 출발편은 에덴리조트에서 출발</strong>하니 심야 도착편은 반드시 앱으로 확인하세요.</li>
+    <li><strong>숙소(솔 바이 멜리아) 기준:</strong> 북부로 갈 때는 <strong>19번</strong>이 정문 큰길 앞(Sol Beach 정류장)에서 바로 서고, 공항·시내는 19번으로 공항까지 나간 뒤 17번으로 갈아타면 됩니다.</li>
+    <li><strong>정류장 구분:</strong> 시내·공항행은 <strong>그랜드월드 T2(12번 주차장)</strong>, 단지 내 셔틀·무료 버기카는 <strong>T1</strong>. 공항 정류장은 국제선 도착장에서 길을 건너 주차장 오른쪽 <strong>'BUS PARKING'</strong> 표지판 옆(연두색 버스)입니다.</li>
+    <li><strong>실시간 확인:</strong> VinBus 앱 또는 <a href="https://maps.vinbus.vn/pq" target="_blank" rel="noopener" style="color:var(--primary); font-weight:700;">maps.vinbus.vn/pq ↗</a> — 정류장을 누르면 도착까지 남은 시간이 나옵니다. 정류장 표지판에는 노선 번호와 <strong>종점(방향)</strong>이 함께 적혀 있으니 상·하행을 꼭 확인하고, 서 있으면 <strong>손을 흔들어 정차 신호</strong>를 주세요.</li>
+    <li><strong>참고:</strong> 요금·시간표는 2026년 12월 확인 기준이고 계절·행사에 따라 바뀝니다. 예매한 빈원더스·사파리 티켓 QR을 캡처해 오프라인으로 저장해 두면 공항에서 바로 무료 탑승할 수 있습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>💳 7. 투어 입장권 구매처 비교 (성인 2 + 소아 1 기준)</h2>
   <p style="font-size:0.85rem; color:#475569; margin-bottom:8px;">※ 모든 플랫폼이 발권 후 환불 불가이므로, 한국에서 미리 사두기보다 <strong>현지에서 방문 전날 저녁에 결제</strong>하는 것이 가장 안전합니다.</p>
   <table class="compare-table">
     <thead>
@@ -825,7 +985,7 @@
 </section>
 
 <section>
-  <h2>🔗 7. 구글 맵 동선 및 예매 바로가기 링크</h2>
+  <h2>🔗 8. 구글 맵 동선 및 예매 바로가기 링크</h2>
   <p style="font-size:0.86rem; color:#64748b; margin-bottom:12px;">※ 데이터나 와이파이가 연결된 상태에서 터치하면 구글 맵 길찾기 및 예매 페이지가 열립니다.</p>
   <div class="link-list">
     <a class="link-btn highlight" href="https://www.google.com/maps/dir/?api=1&origin=Phu+Quoc+International+Airport&destination=SOL+by+Melia+Phu+Quoc&travelmode=driving" target="_blank" rel="noopener">
@@ -884,10 +1044,59 @@
       </div>
       <span class="arrow">지도 ↗</span>
     </a>
-    <a class="link-btn" href="https://maps.google.com/?q=Mai+Huong+Restaurant+Sunset+Town+Phu+Quoc" target="_blank" rel="noopener">
+    <a class="link-btn" href="https://youtu.be/p7ntBipvVQ0" target="_blank" rel="noopener">
       <div>
-        📍 구글 지도: 마이 흐엉 레스토랑 (3일차 남부 저녁)
-        <span class="sub">선셋 타운 실내 에어컨·새우 껍질 손질 서비스 추천 식당</span>
+        🛺 그랜드월드 무료 순환 버기카 가이드 (영상)
+        <span class="sub">정류장 9곳 · 노선 전체 주행 영상 · 16:00 이후 15분 간격</span>
+      </div>
+      <span class="arrow">영상 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Love+Lake+Grand+World+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 그랜드월드 시계탑·사랑의 호수 (분수쇼 · 버기카 8번 정류장)
+        <span class="sub">2일차 21:30 분수쇼 관람 지점 · 테디베어박물관·T1 정류장도 함께 보기</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.vinbus.vn/pq" target="_blank" rel="noopener">
+      <div>
+        🚌 빈버스 실시간 노선 지도 (17·19·20번 · V 셔틀)
+        <span class="sub">정류장별 도착 시간 확인 · 공항 / 솔 바이 멜리아 / 즈엉동 / 그랜드월드 T2</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Sun+Bavaria+GastroPub+Sunset+Town+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 선 바바리아 가스트로펍 (3일차 저녁 · 심포니 오브 더 씨)
+        <span class="sub">선셋타운 해변 붉은 돔 · 18:00~21:00 미니뷔페 · 공연 관람석</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Kiss+of+the+Sea+Sunset+Town+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 키스 오브 더 씨 공연장 (선셋타운)
+        <span class="sub">3일차 21:00 공연 · 21:20경 불꽃놀이가 메인</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Sun+KraftBeer+Garden+Hon+Thom+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 썬 크래프트비어 가든 (3일차 혼똔섬 점심)
+        <span class="sub">테이스트 오브 베트남 구역 · 생맥주 + 구이</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Banh+Xeo+Cuoi+3+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 반쎄오꾸오이3 (4일차 저녁 A안 · 즈엉동)
+        <span class="sub">킹콩마트 차 5분 · 반쎄오·분짜 · 에어컨 완비</span>
+      </div>
+      <span class="arrow">지도 ↗</span>
+    </a>
+    <a class="link-btn" href="https://maps.google.com/?q=Mr+Seafood+Sonasea+Night+Market+Phu+Quoc" target="_blank" rel="noopener">
+      <div>
+        📍 구글 지도: 미스타 씨푸드 (4일차 저녁 B안 · 소나시)
+        <span class="sub">소나시 야시장 입구 · 공항 방향 마지막 코스</span>
       </div>
       <span class="arrow">지도 ↗</span>
     </a>
